@@ -1,7 +1,367 @@
 {
- "actualizado": "2026-12-09T20:50:28.883022Z",
- "total": 122,
+ "actualizado": "2026-12-10T14:25:00.923839Z",
+ "total": 137,
  "noticias": [
+  {
+   "titulo": "Hugo Riascos está vivo: este es su estado de salud tras el atentado con explosivo sobre su casa en Pasto durante visita presidencial",
+   "extracto": "El paciente, quien inicialmente habría sido señalado como la segunda víctima del ataque, se encuentra en estado crítico en la Fundación San Pedro.",
+   "enlace": "https://www.eltiempo.com/colombia/cali/hugo-riascos-esta-vivo-este-es-su-estado-de-salud-tras-el-atentado-con-explosivo-sobre-su-casa-en-pasto-durante-visita-presidencial-3608326",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b19e60e70d70.r_d.132-122-1.png",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T14:08:23Z"
+  },
+  {
+   "titulo": "Un menor de 14 años, entre víctimas del atentado con explosivos en El Tarra, Norte de Santander: esto es lo que se sabe de las dos personas fallecidas",
+   "extracto": "El presidente Abelardo De La Espriella aseguró que los grupos criminales 'no van a seguir matando inocentes ni sometiendo a las comunidades'.",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/menor-de-14-anos-entre-las-personas-fallecidas-tras-atentado-con-explosivos-en-el-tarra-norte-de-santander-esto-es-lo-que-se-sabe-de-las-victimas-3608305",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1a4f9b5a7fd.r_d.230-245-0.png",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T14:07:48Z"
+  },
+  {
+   "titulo": "Así fue la noche de apertura de la pista de patinaje navideña sobre hielo en el Centro Histórico de Cartagena",
+   "extracto": "Así fue la noche de apertura de la pista de patinaje navideña sobre hielo en el Centro Histórico de Cartagena",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/asi-fue-la-noche-de-apertura-de-la-pista-de-patinaje-navidena-sobre-hielo-en-el-centro-historico-de-cartagena-3608341",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/10/6b1aadb2ceb9f.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T14:07:03Z"
+  },
+  {
+   "titulo": "¿Quién es Luis Alfonso Escobar, el gobernador que protagonizó polémico rifirrafe con el presidente De La Espriella? Estas son sus otras controversias",
+   "extracto": "El mandatario hoy encarna la principal voz de disenso frente a Abelardo De La Espriella tras el tenso cruce en Pasto por contratos.",
+   "enlace": "https://www.eltiempo.com/colombia/cali/quien-es-luis-alfonso-escobar-el-gobernador-que-protagonizo-un-polemico-rifirrafe-con-el-presidente-abelardo-de-la-espriella-3608336",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/06/6a9d99912d143.r_d.912-429-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T13:58:49Z"
+  },
+  {
+   "titulo": "Los tres golpes a las disidencias de las Farc y al Clan del Golfo en Antioquia en un mes",
+   "extracto": "Tres de los objetivos de más alto valor criminal en el Norte, Nordeste y Bajo Cauca antioqueño fueron atacados en menos de un mes en operativos del Ejército. El más reciente fue…",
+   "enlace": "https://www.elcolombiano.com/antioquia/tres-golpes-a-disidencias-y-clan-del-golfo-en-antioquia-en-un-mes-AD44656107",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/459x300/0c0/0d0/center/11101/XQNL/bombardeo_52342592_20261209204030.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "antioquia",
+   "etiqueta": "Antioquia",
+   "fecha": "2026-12-10T02:38:10Z"
+  },
+  {
+   "titulo": "Fundación antioqueña necesita $50 millones para regalar 30 prótesis en Navidad: así puede ayudar",
+   "extracto": "Volver a conducir una motocicleta, manejar un carro o realizar por cuenta propia algunas actividades cotidianas son parte de los propósitos que tiene Jaime Camaño Zampayo. Este…",
+   "enlace": "https://www.elcolombiano.com/antioquia/fundacion-antioquena-necesita-dinero-para-donar-protesis-PD44657967",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/463x300/0c0/0d0/center/11101/RTKB/imagen-fundacion-14_52342747_20261209203217.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "antioquia",
+   "etiqueta": "Antioquia",
+   "fecha": "2026-12-10T02:34:58Z"
+  },
+  {
+   "titulo": "Luz verde a megaobra vial de $2,2 billones que unirá a El Santuario, Guatapé y San Roque: se pagaría mediante valorización",
+   "extracto": "La construcción de una nueva vía para conectar el Oriente con el Nordeste antioqueño dio un paso en la Asamblea Departamental. Este miércoles 9 de diciembre fue aprobado el…",
+   "enlace": "https://www.elcolombiano.com/antioquia/estudios-megaobra-vial-oriente-magdalena-medio-valorizacion-OD44658644",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/APIE/pmagdalenamedio-1_52342854_20261209204611.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "antioquia",
+   "etiqueta": "Antioquia",
+   "fecha": "2026-12-10T01:53:57Z"
+  },
+  {
+   "titulo": "Más de $10.737 millones en indemnizaciones recibieron 1.006 víctimas del conflicto armado en Antioquia",
+   "extracto": "Un total de 1.006 víctimas del conflicto armado recibieron cartas de indemnización en Medellín, durante una jornada encabezada por el presidente de la República, Abelardo de la…",
+   "enlace": "https://www.elcolombiano.com/antioquia/indemnizaciones-victimas-del-conflicto-armado-antioquia-presidencia-AD44657117",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/556x300/0c0/0d0/center/11101/EYMB/victimas_52342694_20261209200924.png",
+   "fuente": "El Colombiano",
+   "categoria": "antioquia",
+   "etiqueta": "Antioquia",
+   "fecha": "2026-12-10T01:32:28Z"
+  },
+  {
+   "titulo": "Decretan toque de queda en El Tarra tras los constantes ataques a la población civil: una de las víctimas fatales es el hermano de la gestora social",
+   "extracto": "Fueron siete detonaciones que al momento dejan 19 heridos y dos muertos. De los heridos, hay tres menores de edad en estado de gravedad.",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/decretan-toque-de-queda-en-el-tarra-tras-los-constantes-ataques-a-la-poblacion-civil-una-de-las-victimas-fatales-es-el-hermano-de-la-gestora-social-3608333",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1a5053d850a.r_d.215-266-0.png",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T13:57:13Z"
+  },
+  {
+   "titulo": "“Es un contrasentido”: Uribe insiste en hundir proyecto para prorrogar cargos en la Contraloría y envía mensaje al Senado",
+   "extracto": "El expresidente Álvaro Uribe Vélez le insistió a la bancada del Centro Democrático que voten en contra de un proyecto de ley del contralor Jorge Laverde que busca prorrogar 375…",
+   "enlace": "https://www.elcolombiano.com/colombia/alvaro-uribe-centro-democratico-proyecto-contraloria-MA44666390",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/KQLU/alvaro-uribe_52343899_20261210084654.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T13:53:56Z"
+  },
+  {
+   "titulo": "'Mi hermana Myriam estaba tendida en el piso sin moverse junto a mi papá': desgarrador testimonio tras atentado en Pasto con dron sobre una casa",
+   "extracto": "EL TIEMPO habló con el hermano Myriam del Pilar Riascos, la víctima fatal que dejó el ataque con explosivo el pasado 9 de diciembre.",
+   "enlace": "https://www.eltiempo.com/colombia/cali/mi-hermana-myriam-estaba-tendida-en-el-piso-ensangrentada-junto-a-mi-papa-desgarrador-testimonio-tras-atentado-en-pasto-con-dron-sobre-una-casa-3608314",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b19d610d337f.r_d.364-351-0.png",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T13:52:19Z"
+  },
+  {
+   "titulo": "Médico veterinario de 22 años murió en Caldas tras recibir, presuntamente, una patada de una yegua asustada por la pólvora en el Día de Velitas",
+   "extracto": "El uso de estos elementos suele causar conmoción entre los animales, que se ven afectados por los fuertes estruendos.",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/medico-veterinario-de-22-anos-murio-en-caldas-tras-recibir-presuntamente-una-patada-de-una-yegua-asustada-por-la-polvora-en-el-dia-de-velitas-3608340",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/10/6b1aaabe10194.png",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T13:42:50Z"
+  },
+  {
+   "titulo": "Gobernador de Nariño reclamó tras choque con De la Espriella, pero de Presidencia le respondieron: “No es una víctima”",
+   "extracto": "Un día después del choque público con el presidente Abelardo de la Espriella en Nariño, el gobernador Luis Alfonso Escobar salió a responder en X, donde aseguró que en el evento…",
+   "enlace": "https://www.elcolombiano.com/colombia/luis-alfonso-escobar-reclamo-respuesta-presidencia-de-la-espriella-AA44666413",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/RYBO/abelardo-de-la-espriella-gobernador_52343868_20261210082407.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T13:41:33Z"
+  },
+  {
+   "titulo": "Sindicatos de la Uniautónoma se oponen al regreso de Silvia Gette a la rectoría el mismo día de una audiencia que busca revivir su reintegro",
+   "extracto": "Cuatro organizaciones de trabajadores le piden al Ministerio de Educación que investigue los cinco meses de su administración.",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/sindicatos-de-la-uniautonoma-se-oponen-al-regreso-de-silvia-gette-a-la-rectoria-el-mismo-dia-de-una-audiencia-que-busca-revivir-su-reintegro-3608315",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/10/09/6ac950d7a8cb1.png",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T13:34:40Z"
+  },
+  {
+   "titulo": "“¿Cuántos hijos más tenemos que perder?”: el clamor de las madres del Catatumbo tras muerte de un menor en ataque con drones",
+   "extracto": "Hace apenas dos días, el lunes, las familias del barrio Primero de Enero, en El Tarra (Norte de Santander), prendieron velitas en sus calles. Son las mismas calles por las que los…",
+   "enlace": "https://www.elcolombiano.com/colombia/cuantos-hijos-mas-tenemos-que-perder-el-clamor-de-las-madres-del-catatumbo-tras-muerte-de-un-menor-en-ataque-con-drones-HA44663895",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/TKQT/madre-del-catatumbo-pide-al-presiden_52343584_20261210062648.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T13:23:15Z"
+  },
+  {
+   "titulo": "Policía Metropolitana reporta 85 capturas y golpes a cinco estructuras criminales en Barranquilla en los primeros ocho días del Plan Navidad",
+   "extracto": "Se incautaron 15 armas de fuego, 521 armas blancas y 64 kilos de pólvora. Policías y militares patrullan barrios del sur.",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/policia-metropolitana-reporta-85-capturas-y-golpes-a-cinco-estructuras-criminales-en-barranquilla-en-los-primeros-ocho-dias-del-plan-navidad-3608324",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/10/6b1aa5b822290.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T13:19:45Z"
+  },
+  {
+   "titulo": "La movida política en Antioquia: las cartas que prepara la izquierda y los dos precandidatos que se mandaron “a estudiar”",
+   "extracto": "La izquierda antioqueña ya está preparándose para la batalla por el poder local de 2027 y todo parece indicar que pondrá sus apuestas más fuertes en la puja por la Gobernación de…",
+   "enlace": "https://www.elcolombiano.com/antioquia/la-movida-politica-en-antioquia-las-cartas-que-prepara-la-izquierda-y-los-dos-precandidatos-que-se-mandaron-a-estudiar-LD44654791",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/hxqz5fgwoaaxcwt_52342328_20261209192106.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "antioquia",
+   "etiqueta": "Antioquia",
+   "fecha": "2026-12-10T00:20:44Z"
+  },
+  {
+   "titulo": "195 especies de aves y 187 de plantas: los hallazgos de una expedición científica por el Oriente y el Magdalena Medio",
+   "extracto": "Los caminos conectan lugares y tiempos: guardan historias, saberes y formas de entender el territorio. Uno de ellos es el antiguo Camino de Mulatos, una ruta que durante años…",
+   "enlace": "https://www.elcolombiano.com/antioquia/aves-plantas-expedicion-cientifica-oriente-magdalena-medio-ID44654509",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/416x300/0c0/0d0/center/11101/MLSR/rio-magdalena-expedicion-camino-mula_52342194_20261209190315.png",
+   "fuente": "El Colombiano",
+   "categoria": "antioquia",
+   "etiqueta": "Antioquia",
+   "fecha": "2026-12-10T00:11:33Z"
+  },
+  {
+   "titulo": "Construirán una nueva vía entre Marinilla y El Peñol por $15 mil millones; primera etapa será de 4 kilómetros",
+   "extracto": "La Secretaría de Infraestructura de Antioquia anunció la firma conjunta con el municipio de Marinilla de un convenio por cerca de $15.000 millones para la construcción de la nueva…",
+   "enlace": "https://www.elcolombiano.com/antioquia/nueva-via-marinilla-el-penol-antioquia-PD44651482",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/428x300/0c0/0d0/center/11101/HEOJ/svia-penol-guatape-68_52342027_20261209182738.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "antioquia",
+   "etiqueta": "Antioquia",
+   "fecha": "2026-12-09T23:35:07Z"
+  },
+  {
+   "titulo": "Atrapados entre el derrumbe y la dificultad de encontrar arriendo: siete damnificados en Bello siguen en zona de riesgo por lluvias",
+   "extracto": "Un fuerte estruendo interrumpió la madrugada del lunes 7 de diciembre en la vereda Hato Viejo, zona rural de Bello. La tierra se desprendió y una vivienda terminó destruida. El…",
+   "enlace": "https://www.elcolombiano.com/antioquia/derrumbe-damnificados-viviendo-gestion-de-riesgo-bello-hatoviejo-DC44649318",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/539x300/0c0/0d0/center/11101/HOKG/hatoviejo-casa_52340837_20261209174750.png",
+   "fuente": "El Colombiano",
+   "categoria": "antioquia",
+   "etiqueta": "Antioquia",
+   "fecha": "2026-12-09T23:15:59Z"
+  },
+  {
+   "titulo": "“Los rastrearemos y los mataremos”: Estados Unidos cierra filas con De la Espriella tras el atentado en Pasto",
+   "extracto": "La respuesta de Washington al atentado contra el presidente Abelardo de la Espriella fue inmediata. “A los narcoterroristas: si atacan a nuestros socios de A3C (escudo de las…",
+   "enlace": "https://www.elcolombiano.com/colombia/los-rastrearemos-y-los-mataremos-estados-unidos-cierra-filas-con-de-la-espriella-tras-el-atentado-en-pasto-IA44664491",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/PQST/abelardo-de-la-espriella-pete-hegset_52343708_20261210075248.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T13:11:09Z"
+  },
+  {
+   "titulo": "Hombre habría sido asesinado por su pareja en Cesar, al parecer por darle ‘like’ a otra mujer en redes sociales",
+   "extracto": "La muerte de César Augusto Padilla Quiñones, de 35 años, es materia de investigación en Aguachica, sur del Cesar. El hombre falleció durante la madrugada del martes festivo 8 de…",
+   "enlace": "https://www.elcolombiano.com/colombia/hombre-asesinado-pareja-cesar-like-otra-mujer-redes-sociales-dia-velitas-AA44665410",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/GNPO/hombre-habria-sido-asesinado-por-su_52343808_20261210074543.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T13:02:02Z"
+  },
+  {
+   "titulo": "Exfiscal Angélica Monsalve atribuye su detención a un “ataque sistemático” e influencias de De la Espriella",
+   "extracto": "La abogada y exfiscal Angélica Monsalve Gaviria fue capturada en Bogotá debido a una circular roja de Interpol por presunta estafa y hurto calificado tras un proceso en Venezuela…",
+   "enlace": "https://www.elcolombiano.com/colombia/angelica-monsalve-exfiscal-atribuye-detencion-interpol-ataque-sistematico-CA44664336",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/RCJO/exfiscal-angelica-monsalve-circular_52343630_20261210073817.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T12:45:23Z"
+  },
+  {
+   "titulo": "Atentado en Pasto: la ciudad amanece militarizada tras ataque con dron contra presidente De La Espriella; lo que cambia y lo que se ha ordenado",
+   "extracto": "Las medidas tomadas para la seguridad de la capital de Nariño y lo que viene tras el atentado contra el presidente.",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/atentado-en-pasto-la-ciudad-amanece-militarizada-tras-ataque-con-dron-contra-presidente-de-la-espriella-lo-que-cambia-y-lo-que-se-ha-ordenado-3608309",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b19c1f867fcf.r_d.514-73-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T12:13:07Z"
+  },
+  {
+   "titulo": "Atentado contra De la Espriella agitó el orden público en el país y provocó reacción del Gobierno de EE. UU.",
+   "extracto": "El disidente de las Farc, alias Iván Mordisco, habría planeado un atentado contra el presidente Abelardo de la Espriella durante su visita a Pasto, Nariño. Sin embargo, el ataque…",
+   "enlace": "https://www.elcolombiano.com/colombia/ivan-mordisco-responsable-atentado-contra-abelardo-pasto-IA44661797",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/533x300/0c0/0d0/center/11101/FJPH/tamanos-el-colombiano-2026-12-09t2_52343286_20261209215435.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T11:13:24Z"
+  },
+  {
+   "titulo": "Santa Fe vs. Bucaramanga: la final de la Liga BetPlay ya tiene fechas y horarios definidos tras confirmación de la Dimayor",
+   "extracto": "La estrella de Navidad se definirá en Bucaramanga, donde se jugará el duelo de vuelta.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-vs-bucaramanga-la-final-de-la-liga-betplay-ya-tiene-fechas-y-horarios-definidos-tras-confirmacion-de-la-dimayor-3608342",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/10/26/6ae012c78ead9.r_d.552-563-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-10T13:52:03Z"
+  },
+  {
+   "titulo": "¿Por qué su gato bebe mucha agua? Veterinarios advierten sobre tres enfermedades silenciosas",
+   "extracto": "El aumento inusual en el consumo de líquidos, conocido como polidipsia, puede ser un síntoma visible de varias patologías.",
+   "enlace": "https://www.eltiempo.com/cultura/gente/por-que-su-gato-bebe-mucha-agua-veterinarios-advierten-sobre-tres-enfermedades-silenciosas-3608332",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1aaaa483350.r_d.959-289-0.png",
+   "fuente": "El Tiempo",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-10T13:38:46Z"
+  },
+  {
+   "titulo": "Estos son los clubes colombianos clasificados a la Copa Libertadores y Copa Sudamericana",
+   "extracto": "Ocho equipos ya aseguraron su cupo a torneos internacionales; el próximo clasificado se definirá según quién se corone campeón.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/estos-son-los-clubes-colombianos-clasificados-a-la-copa-libertadores-y-copa-sudamericana-3608327",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/10/6b1aa9e964542.png",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-10T13:36:21Z"
+  },
+  {
+   "titulo": "Actor Jimmy Vásquez confirmó la muerte de su hermano mayor y reveló que padecía depresión: 'Perdió la batalla'",
+   "extracto": "El actor colombiano confirmó el fallecimiento de su hermano, quien tenía menos de 60 años, y pidió acompañar a las personas que padecen depresión.",
+   "enlace": "https://www.eltiempo.com/cultura/gente/actor-jimmy-vasquez-confirmo-la-muerte-de-su-hermano-mayor-y-revelo-que-padecia-depresion-perdio-la-batalla-3608328",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1aa78788b4e.r_d.186-135-0.png",
+   "fuente": "El Tiempo",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-10T13:32:52Z"
+  },
+  {
+   "titulo": "Santa Fe clasificó a la final de la Liga BetPlay 2026-II: así fue su campaña en números y resultados",
+   "extracto": "Con 13 victorias, el cuadro capitalino consiguió lo necesario para instalarse en la definición del torneo colombiano ante Bucaramanga.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-clasifico-a-la-final-de-la-liga-betplay-2026-ii-asi-fue-su-campana-en-numeros-y-resultados-3608329",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b1a0ce1361bd.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-10T13:20:16Z"
+  },
+  {
+   "titulo": "Hugo Rodallega, feliz por la clasificación de Santa Fe a la final, le pone la mira al duelo contra Bucaramanga: 'Demostramos garra y corazón'",
+   "extracto": "El artillero anotó uno de los goles en la victoria contra Independiente Medellín.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/hugo-rodallega-feliz-por-la-clasificacion-de-santa-fe-a-la-final-le-pone-la-mira-al-duelo-contra-bucaramanga-demostramos-garra-y-corazon-3608325",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/10/6b1aa4da15faa.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-10T13:12:29Z"
+  },
+  {
+   "titulo": "Polémica por campaña navideña empresarial: denuncian supuestas cartas de niños de un año pidiendo PlayStation 5",
+   "extracto": "El hecho ocurrió en Chile y en las misivas, supuestamente, los pedidos eran hechos por niños de tan solo un año de edad.",
+   "enlace": "https://www.eltiempo.com/cultura/gente/indignacion-por-empresa-que-quiso-buscar-padrinos-para-ninos-en-condicion-de-vulnerabilidad-y-en-las-cartas-pedian-playstation-3608312",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/10/6b1a96519c2d6.png",
+   "fuente": "El Tiempo",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-10T13:09:24Z"
+  },
+  {
+   "titulo": "Video | Reviva el golazo de Hugo Rodallega que catapultó a Santa Fe a la final de la Liga BetPlay tras la victoria contra Medellín",
+   "extracto": "El delantero caleño ingresó desde el banquillo y anotó en el tiempo de descuento.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/video-reviva-el-golazo-de-hugo-rodallega-que-catapulto-a-santa-fe-a-la-final-de-la-liga-betplay-tras-la-victoria-contra-medellin-3608310",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b1a218606eae.r_d.564-441-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-10T12:47:04Z"
+  },
+  {
+   "titulo": "Un Santa Fe lleno de coraje es de nuevo finalista de la Liga BetPlay: venció al Medellín y ahora va por Bucaramanga",
+   "extracto": "El León, que falló un penalti, se levantó y se impuso 2-0, con goles de Fagúndez y Rodallega.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/un-santa-fe-lleno-de-coraje-es-de-nuevo-finalista-de-la-liga-betplay-vencio-al-medellin-y-ahora-va-por-bucaramanga-3608290",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b1a0ce01baf5.r_d.530-357-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-10T11:23:22Z"
+  },
+  {
+   "titulo": "Dañaron el alumbrado en Segovia en plena Noche de las Velitas: le habrían metido mano sin permiso a las redes eléctricas",
+   "extracto": "Mientras las familias de Segovia se preparaban para celebrar la Noche de Velitas y recorrer los alumbrados navideños, el parque principal del municipio se quedó a oscuras. Una…",
+   "enlace": "https://www.elcolombiano.com/antioquia/segovia-danaron-alumbrado-noche-de-las-velitas-HC44646526",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/468x300/0c0/0d0/center/11101/DEBA/alumbrados-segovia_52339758_20261209163644.png",
+   "fuente": "El Colombiano",
+   "categoria": "antioquia",
+   "etiqueta": "Antioquia",
+   "fecha": "2026-12-09T21:53:27Z"
+  },
+  {
+   "titulo": "Tenían acceso a las antenas y se habrían robado sus equipos: así operaría ‘Depredadores de la Red’",
+   "extracto": "Los equipos que permiten que una antena de telefonía móvil funcione y preste servicios de internet y llamadas se convirtieron en el objetivo de una red delincuencial que habría…",
+   "enlace": "https://www.elcolombiano.com/antioquia/depredadores-red-hurto-equipos-telecomunicaciones-cinco-municipios-IF44638202",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/416x300/0c0/0d0/center/11101/TBMY/depredadores-de-la-red-captura_52338273_20261209150750.png",
+   "fuente": "El Colombiano",
+   "categoria": "antioquia",
+   "etiqueta": "Antioquia",
+   "fecha": "2026-12-09T20:18:31Z"
+  },
   {
    "titulo": "De película: así fue el operativo para capturar, en Itagüí, a sicarios que iban en una lujosa camioneta",
    "extracto": "El crimen de Jaime Alberto Peña Leal, durante la Noche de Velitas en Itagüí, sur del Área Metropolitana de Medellín, no fue como muchos otros, con pistoleros en moto. Este llamó…",
@@ -23,14 +383,54 @@
    "fecha": "2026-12-09T19:30:35Z"
   },
   {
-   "titulo": "“Salimos del gobierno de la traba al destrabe”: José Manuel Restrepo",
-   "extracto": "El vicepresidente José Manuel Restrepo Abondano asistió a un encuentro de egresados en la Universidad EIA, ubicada en Envigado, Antioquia, institución de la que fue rector. En la…",
-   "enlace": "https://www.elcolombiano.com/antioquia/salimos-del-gobierno-de-la-traba-al-destrabe-jose-manuel-restrepo-NM44592179",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/JRRT/jose-manuel-restrepo-1_52328529_20261209130633.jpg",
+   "titulo": "“Me quieren matar”: De la Espriella habla de supuesto plan para atentar contra su vida y señala quién estaría detrás",
+   "extracto": "En medio de la alerta por el atentado ocurrido en Pasto, Nariño, durante su visita, el presidente Abelardo de la Espriella denunció nuevas amenazas contra su vida y lanzó…",
+   "enlace": "https://www.elcolombiano.com/colombia/abelardo-habla-de-supuesto-plan-para-atentar-contra-su-vida-y-senala-responsables-HD44656405",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/UNYT/des-deben-estar-sometidas-a-la-const_52342685_20261209200204.jpg",
    "fuente": "El Colombiano",
-   "categoria": "antioquia",
-   "etiqueta": "Antioquia",
-   "fecha": "2026-12-09T19:08:24Z"
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T03:00:01Z"
+  },
+  {
+   "titulo": "“Profundamente preocupado”: Marco Rubio rechazó atentado contra De la Espriella y anticipó postura de EE. UU.",
+   "extracto": "El secretario de Estado de Estados Unidos, Marco Rubio, expresó su preocupación por el presunto atentado contra el presidente Abelardo de la Espriella, durante su visita a Pasto…",
+   "enlace": "https://www.elcolombiano.com/colombia/profundamente-preocupado-marco-rubio-rechazo-atentado-contra-de-la-espriella-y-anticipo-postura-de-ee-uu-AA44661256",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/INYT/des-deben-estar-sometidas-a-la-const_52343280_20261209214708.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T02:58:19Z"
+  },
+  {
+   "titulo": "Estas son las pruebas con las que la Fiscalía imputará a cinco personas de la campaña de Iván Cepeda",
+   "extracto": "La Fiscalía llevará ante un juez a cinco personas por presuntas irregularidades en las cuentas de la consulta interna del Pacto Histórico, realizada el 26 de octubre de 2025, en…",
+   "enlace": "https://www.elcolombiano.com/colombia/campana-ivan-cepeda-imputacion-gerente-contadora-fiscalia-EA44660206",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/533x300/0c0/0d0/center/11101/DJPH/tamanos-el-colombiano-2026-12-09t2_52342992_20261209212932.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T02:29:29Z"
+  },
+  {
+   "titulo": "Video | Ataques con drones explosivos dejaron al menos tres muertos y 15 heridos en El Tarra, Norte de Santander",
+   "extracto": "Una serie de ataques perpetrados con drones cargados de explosivos contra el casco urbano del municipio de El Tarra, en Norte de Santander , dejó este miércoles 9 de diciembre un…",
+   "enlace": "https://www.elcolombiano.com/colombia/ataques-drones-explosivos-dejan-cuatro-muertos-diez-heridos-el-tarra-norte-santander-OD44652185",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/SROO/foto-ataques-con-drones-cargados-de_52342076_20261209195845.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T02:27:08Z"
+  },
+  {
+   "titulo": "Video | “Al presidente de la República no se le interrumpe”: así fue el duro encontrón entre De la Espriella y el gobernador de Nariño",
+   "extracto": "Un fuerte encontrón entre el presidente, Abelardo de la Espriella , y el gobernador de Nariño, Luis Alfonso Escobar , ocurrió este miércoles 9 de diciembre en la visita del jefe…",
+   "enlace": "https://www.elcolombiano.com/colombia/video-asi-fue-encontron-presidente-abelardo-de-la-espriella-gobernador-narino-AD44656699",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/MBUT/foto-asi-fue-el-duro-encontron-entre_52342701_20261209204315.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T02:14:47Z"
   },
   {
    "titulo": "Cayó “Teherán”, un temido criminal que ganaba más de 4.000 millones de pesos por rentas ilegales en el Urabá",
@@ -53,6 +453,16 @@
    "fecha": "2026-12-09T17:41:10Z"
   },
   {
+   "titulo": "De la Espriella denuncia atentado en su contra durante visita a Pasto: una mujer murió y otra persona está grave",
+   "extracto": "A través de un mensaje en su cuenta de X, el presidente Abelardo de la Espriella denunció un atentado en Pasto, Nariño, que, según afirmó, habría estado dirigido contra su…",
+   "enlace": "https://www.elcolombiano.com/colombia/de-la-espriella-denuncia-atentado-dron-pasto-GC44641061",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/533x300/0c0/0d0/center/11101/QHKP/atentado-abelardo-pasto-diciembre-20_52342721_20261209201826.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T01:28:55Z"
+  },
+  {
    "titulo": "¿Cómo armar un pesebre en Navidad? El significado de esta tradición y consejos para hacerlo en casa",
    "extracto": "Cada diciembre, en miles de hogares colombianos “se desempolvan” las figuras de María, José y el Niño Jesús para dar forma a una de las costumbres más arraigadas de la Navidad: el…",
    "enlace": "https://www.elcolombiano.com/antioquia/como-hacer-pesebre-navidad-significado-tradicion-nacimiento-jesus-OH44619456",
@@ -61,6 +471,26 @@
    "categoria": "antioquia",
    "etiqueta": "Antioquia",
    "fecha": "2026-12-09T17:09:35Z"
+  },
+  {
+   "titulo": "“Se fue sin saber por qué destrozaron a nuestra familia”: el duro testimonio del hijo de Gloria Polanco",
+   "extracto": "La guerra alcanzó a Gloria Polanco de Lozada de muchas maneras. Su esposo fue asesinado, ella fue secuestrada por las Farc y sus dos hijos también estuvieron en poder de esa…",
+   "enlace": "https://www.elcolombiano.com/colombia/se-fue-sin-saber-por-que-destrozaron-a-nuestra-familia-el-duro-testimonio-del-hijo-de-gloria-polanco-PD44656090",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/KNYT/des-deben-estar-sometidas-a-la-const_52340546_20261209194019.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T01:01:40Z"
+  },
+  {
+   "titulo": "De la Espriella denunció irregularidades en contratos de regalías por $480.000 millones en Nariño",
+   "extracto": "Tal cual ha sido recurrente en medio de las visitas que el presidente Abelardo de la Espriella ha realizado en los territorios, un fuerte encontrón se dio entre el mandatario y el…",
+   "enlace": "https://www.elcolombiano.com/colombia/de-la-espriella-gobernador-narino-denuncias-contratos-regalias-KD44653823",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/533x300/0c0/0d0/center/11101/QKPH/tamanos-el-colombiano-2026-12-09t1_52342045_20261209195931.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T01:01:40Z"
   },
   {
    "titulo": "Al personal de la salud del Manuel Uribe Ángel, de Envigado, le deben hasta seis meses de salario: esto responden las directivas",
@@ -73,6 +503,36 @@
    "fecha": "2026-12-09T16:59:10Z"
   },
   {
+   "titulo": "Las causas del fracaso y la nueva eliminación de Millonarios: sin final de Liga y sin torneo internacional",
+   "extracto": "Los azules no disputan un título desde el primer semestre de 2023.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/las-causas-del-fracaso-y-la-nueva-eliminacion-de-millonarios-sin-final-de-liga-y-sin-torneo-internacional-3608297",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b18df2fc531d.r_d.1009-182-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-10T04:46:04Z"
+  },
+  {
+   "titulo": "Iván Mordisco estaría detrás del atentado contra De la Espriella en Pasto, informó el MinDefensa",
+   "extracto": "El ataque con un dron cargado de explosivos en Pasto, que, según confirmó el presidente Abelardo de la Espriella, iba dirigido en su contra, habría sido perpetrado por la…",
+   "enlace": "https://www.elcolombiano.com/colombia/mindefensa-disidencias-farc-atentado-de-la-espriella-pasto-DD44654610",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/533x300/0c0/0d0/center/11101/FJPH/tamanos-el-colombiano-2026-12-09t2_52342278_20261209200402.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-10T00:43:58Z"
+  },
+  {
+   "titulo": "Video | El primer gol de James Rodríguez en la Liga llegó tarde: Nacional se despidió sin ganarle al Once Caldas",
+   "extracto": "Quinto empate consecutivo de los verdolagas contra el Blanco Blanco, en la despedida de los cuadrangulares semifinales.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/video-el-primer-gol-de-james-rodriguez-en-la-liga-llego-tarde-nacional-se-despidio-sin-ganarle-al-once-caldas-3608296",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b1a2c969b046.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-10T04:39:22Z"
+  },
+  {
    "titulo": "Unos 12 integrantes del Clan del Golfo habrían sido abatidos en bombardeo en Antioquia, confirma gobernador Rendón",
    "extracto": "Aún con inspecciones en la zona —entre ellas la extracción de varios cuerpos de presuntos criminales dados de baja—, el gobernador de Antioquia, Andrés Julián Rendón, entregó…",
    "enlace": "https://www.elcolombiano.com/antioquia/bombardeo-clan-del-golfo-ituango-valdivia-alias-macho-viejo-GH44613005",
@@ -81,6 +541,106 @@
    "categoria": "antioquia",
    "etiqueta": "Antioquia",
    "fecha": "2026-12-09T16:00:20Z"
+  },
+  {
+   "titulo": "Así va la reclasificación: ya están definidos los ocho equipos de Colombia en torneos de Conmebol; Santa Fe aseguró Copa Libertadores",
+   "extracto": "Junior y Nacional también están fijos en ese torneo. La final de la Liga entregará al último clasificado.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/asi-va-la-reclasificacion-ya-estan-definidos-los-ocho-equipos-de-colombia-en-torneos-de-conmebol-santa-fe-aseguro-copa-libertadores-3608294",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b1a218606eae.r_d.564-441-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-10T03:55:45Z"
+  },
+  {
+   "titulo": "Ministra de Trabajo pone condiciones al aumento del salario mínimo de 2027, ¿qué pide?",
+   "extracto": "La negociación del salario mínimo de Colombia para 2027 tiene un nuevo llamado desde el Gobierno, debido a que la ministra del Trabajo, Natalia López Fuentes, pidió a empresarios…",
+   "enlace": "https://www.elcolombiano.com/colombia/salario-minimo-2027-ministerio-trabjao-inflacion-empleo-formal-PC44648788",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/GURO/ministra-nata-lopez-trabajo-salario_52340610_20261209181702.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-09T23:30:53Z"
+  },
+  {
+   "titulo": "Franco Fagúndez y el parte de victoria por el paso de Santa Fe a la final: ‘Yo estoy como loco para que me compren’",
+   "extracto": "Tras fallar un penalti en el primer tiempo, el uruguayo anotó el gol que abrió el camino del triunfo contra el Medellín.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/franco-fagundez-y-el-parte-de-victoria-por-el-paso-de-santa-fe-a-la-final-yo-estoy-como-loco-para-que-me-compren-3608292",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b1a1ae20711e.r_d.645-396-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-10T03:24:51Z"
+  },
+  {
+   "titulo": "CNE otorgó personería jurídica al partido político de Carlos Alonso Lucio, exintegrante del M-19 y cercano a De la Espriella",
+   "extracto": "La Sala Plena del Consejo Nacional Electoral (CNE) le otorgó personería jurídica al Movimiento Bolivariano, un nuevo partido político de Carlos Alonso Lucio López , esposo de…",
+   "enlace": "https://www.elcolombiano.com/colombia/movimiento-bolivariano-carlos-alonso-lucio-personeria-juridica-PC44647901",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/TPGB/carlos-alonso-lucio_52340241_20261209180827.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-09T23:20:20Z"
+  },
+  {
+   "titulo": "Fuerte temblor con epicentro en el Pacífico colombiano sacudió a varias regiones del país: ¿lo sintió?",
+   "extracto": "A 63 kilómetros de Bajo Baudó, en el departamento de Chocó, se localizó el epicentro del temblor que sacudió el Pacífico colombiano en la tarde de este miércoles, 9 de diciembre…",
+   "enlace": "https://www.elcolombiano.com/colombia/temblor-hoy-miercoles-epicentro-pacifico-colombiano-magnitud-4-0-PC44649204",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/AEDN/foto-temblor-pacifico-colombiano_52341220_20261209175608.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-09T23:07:32Z"
+  },
+  {
+   "titulo": "Vevo anunció cierre gradual de sus operaciones durante el 2027 después de 17 años de operación: ¿qué pasará con los videoclips que están en YouTube?",
+   "extracto": "La compañía, que distribuyó millones de videos oficiales de artistas como Beyoncé, Rihanna y Justin Bieber, dejará de operar en el primer trimestre.",
+   "enlace": "https://www.eltiempo.com/cultura/musica-y-libros/vevo-anuncio-cierre-gradual-de-sus-operaciones-durante-el-2027-despues-de-17-anos-de-operacion-que-pasara-con-los-videoclips-que-estan-en-youtube-3608076",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b1982a377729.png",
+   "fuente": "El Tiempo",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-10T02:59:17Z"
+  },
+  {
+   "titulo": "Fiscalía acusó formalmente a César Manrique por el escándalo de la UNGRD",
+   "extracto": "La Fiscalía acusó formalmente a César Manrique Soacha, exdirector del Departamento Administrativo de la Función Pública, por su presunta participación en el entramado de…",
+   "enlace": "https://www.elcolombiano.com/colombia/fiscalia-acuso-formalmente-a-cesar-manrique-por-el-escandalo-de-la-ungrd-NC44644823",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/VNYT/des-deben-estar-sometidas-a-la-const_52339537_20261209161513.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-09T21:32:45Z"
+  },
+  {
+   "titulo": "Goliat defiende a David",
+   "extracto": "La multa de 420.000 euros contra Netflix por irrespetar la escultura de Miguel Ángel muestra el celo de algunos países por defender su cultura.",
+   "enlace": "https://www.eltiempo.com/cultura/musica-y-libros/goliat-defiende-a-david-3608280",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b1a00f6396e1.r_d.1559-247-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-10T01:32:31Z"
+  },
+  {
+   "titulo": "En video | Brujería y crímenes en Colombia, los expedientes que explora el episodio final de Revelaciones del Bajo Mundo",
+   "extracto": "Por insólito que parezca, los expedientes de la justicia colombiana están plagados de crímenes en los que la brujería fue utilizada como arma para intimidar a las víctimas. Casos…",
+   "enlace": "https://www.elcolombiano.com/colombia/revelaciones-del-bajo-mundo-podcast-brujeria-arma-de-criminales-FF44633688",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/300x300/0c0/0d0/center/11101/YMMD/img-20251223-wa0068_52337293_20261209145909.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-09T21:30:27Z"
+  },
+  {
+   "titulo": "Petro, Benedetti y Alcocer siguen en la lista Clinton: ¿por qué no salieron junto a los otros 63?",
+   "extracto": "El Gobierno de Estados Unidos retiró de su lista de sancionados a 63 personas, empresas y embarcaciones , en una decisión que incluyó a varias sociedades colombianas que figuraban…",
+   "enlace": "https://www.elcolombiano.com/colombia/por-que-petro-benedetti-alcocer-siguen-lista-clinton-estados-unidos-KE44627940",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/UBHK/benedetti-petro-y-alcocer_52336799_20261209170606.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-09T21:04:14Z"
   },
   {
    "titulo": "De la Espriella anuncia nuevo bombardeo: ahora contra “objetivo de alto valor” en Antioquia",
@@ -93,44 +653,14 @@
    "fecha": "2026-12-09T12:59:21Z"
   },
   {
-   "titulo": "'El terrorismo no va a doblegar mi voluntad': presidente De La Espriella confirma atentado en Pasto; explosivo cayó en la casa de la familia Riascos",
-   "extracto": "Una explosión en el barrio El Bosque de Pasto cobró la vida de un adulto mayor durante la visita presidencial.",
-   "enlace": "https://www.eltiempo.com/colombia/cali/el-terrorismo-no-va-a-doblegar-mi-voluntad-presidente-de-la-espriella-confirma-atentado-en-pasto-explosivo-cayo-en-la-casa-de-la-familia-riascos-3608180",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11d099f0e91.r_d.1007-556-0.jpeg",
+   "titulo": "La nueva novela de Quentin Tarantino, 'Las aventuras de Cliff Booth', se publica en español este jueves 10 de diciembre",
+   "extracto": "La película que inspira el libro llegará a Netflix el 23 de diciembre. Se trata de un secuela de 'Érase una vez en Hollywood', de nuevo con Brad Pitt.",
+   "enlace": "https://www.eltiempo.com/cultura/musica-y-libros/la-nueva-novela-de-quentin-tarantino-las-aventuras-de-cliff-booth-se-publica-en-espanol-este-jueves-10-de-diciembre-3608266",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19f1a39e237.png",
    "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-09T20:39:17Z"
-  },
-  {
-   "titulo": "Reportan explosión en Pasto que habría dejado una persona fallecida durante la visita presidencial a la ciudad: esto se sabe",
-   "extracto": "Las autoridades investigan las circunstancias y los posibles motivos del hecho.",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-explosion-en-pasto-que-habria-dejado-una-persona-fallecida-esto-se-sabe-del-hecho-3608165",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2022/08/28/630b6f0ba4696.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-09T20:31:26Z"
-  },
-  {
-   "titulo": "Con heridas de arma blanca hallan muerto a un hombre dentro de su apartamento en Soledad (Atlántico): su pareja sentimental es la principal sospechosa",
-   "extracto": "El hombre era conductor de plataformas digitales y sobre la mujer no se tiene precisión del nombre, pero vecinos afirman que es venezolana.",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/con-heridas-de-arma-blanca-hallan-muerto-a-un-hombre-dentro-de-su-apartamento-en-soledad-atlantico-su-pareja-sentimental-es-la-principal-sospechosa-3608166",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19b6f222faf.png",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-09T20:15:00Z"
-  },
-  {
-   "titulo": "Ya se sienten las brisas carnavaleras con ‘Pa’ Todo el Mundo’, la canción de la Reina del Carnaval de Barranquilla",
-   "extracto": "Salwa Maloof Habib prepara el ambiente para el Carnaval con este tema junto a Eddy Herrera, Mr. Black, Giselle Lacouture y Yera. Así suena.",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/ya-se-sienten-las-brisas-carnavaleras-con-pa-todo-el-mundo-la-cancion-de-la-reina-del-carnaval-de-barranquilla-3608157",
-   "imagen": "",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-09T20:05:00Z"
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-10T00:28:12Z"
   },
   {
    "titulo": "Fiscalía imputará a cinco personas de la campaña de Iván Cepeda en la consulta del Pacto: investiga presunto engaño al CNE",
@@ -140,17 +670,17 @@
    "fuente": "El Colombiano",
    "categoria": "colombia",
    "etiqueta": "Colombia",
-   "fecha": "2026-12-09T20:04:58Z"
+   "fecha": "2026-12-09T20:12:08Z"
   },
   {
-   "titulo": "Mujer asesinó a su esposo durante la celebración del Día de las Velitas en Aguachica, Cesar",
-   "extracto": "El episodio ocurrió en el barrio Los Cocos y dejó a una familia de luto durante una de las celebraciones tradicionales de diciembre.",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/mujer-habria-asesinado-a-su-esposo-durante-la-celebracion-del-dia-de-las-velitas-en-aguachica-cesar-3608147",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19abfda7f7e.png",
+   "titulo": "Murió Jeremy Leven, recordado guionista de 'The Notebook' y director de 'Don Juan DeMarco'",
+   "extracto": "Su muerte se produjo en Nueva York, a causa de un cáncer de próstata, a los 85 años. Trabajó con estrellas como Marlon Brando y Johhny Depp.",
+   "enlace": "https://www.eltiempo.com/cultura/cine-y-tv/murio-jeremy-leven-recordado-guionista-de-the-notebook-y-director-de-don-juan-demarco-3608261",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19ed25d2dca.jpeg",
    "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-09T20:04:21Z"
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-10T00:10:28Z"
   },
   {
    "titulo": "Con un tigre pintado y dando la bienvenida a la patria milagro: avión presidencial fue modificado al estilo De la Espriella",
@@ -163,24 +693,14 @@
    "fecha": "2026-12-09T20:03:44Z"
   },
   {
-   "titulo": "De los homicidios al control del microtráfico: así operaba alias Mojarro, presunto cerebro criminal de la red urbana del 'clan del Golfo' en el Valle",
-   "extracto": "El detenido, de 44 años, habría coordinado el accionar de la estructura criminal en el norte y centro del departamento.",
-   "enlace": "https://www.eltiempo.com/colombia/cali/de-los-homicidios-al-control-del-microtrafico-asi-operaba-alias-mojarro-presunto-cerebro-criminal-de-la-red-urbana-del-clan-del-golfo-en-el-valle-3608159",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19ae372e1a0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-09T19:56:55Z"
-  },
-  {
    "titulo": "Corte Suprema dio 48 horas a la Fiscalía para entregar a Carlos Caicedo detalles de denuncia por presunto abuso sexual",
-   "extracto": "Hace minutos la Sala Penal de la Corte Suprema de Justicia le ordenó a la Fiscalía entregar a Carlos Caicedo una descripción “ clara, concreta y suficiente” de la denuncia por el…",
+   "extracto": "La Sala Penal de la Corte Suprema de Justicia le ordenó a la Fiscalía entregar a Carlos Caicedo una descripción “clara, concreta y suficiente” de la denuncia por el presunto abuso…",
    "enlace": "https://www.elcolombiano.com/colombia/corte-suprema-ordena-fiscalia-entregar-carlos-caicedo-detalles-denuncia-abuso-sexual-HF44636203",
    "imagen": "https://estaticos.elcolombiano.com/binrepository/533x300/0c0/0d0/center/11101/GKPH/tamanos-el-colombiano-2026-12-09t1_52337848_20261209144308.png",
    "fuente": "El Colombiano",
    "categoria": "colombia",
    "etiqueta": "Colombia",
-   "fecha": "2026-12-09T19:47:35Z"
+   "fecha": "2026-12-09T20:01:54Z"
   },
   {
    "titulo": "Capturaron en Bogotá a la exfiscal Angélica Monsalve; tenía circular roja de Interpol",
@@ -193,6 +713,16 @@
    "fecha": "2026-12-09T19:42:55Z"
   },
   {
+   "titulo": "La actriz y comediante Melissa McCarthy recibirá el segundo premio honorífico de los Globos de Oro 2027",
+   "extracto": "La organización le concederá el Carol Burnett por \"una notable capacidad para aportar humor, corazón y humanidad a cada papel\".",
+   "enlace": "https://www.eltiempo.com/cultura/cine-y-tv/la-actriz-y-comediante-melissa-mccarthy-recibira-el-segundo-premio-honorifico-de-los-globos-de-oro-3608254",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b19e53558387.r_d.319-209-0.png",
+   "fuente": "El Tiempo",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-09T23:37:38Z"
+  },
+  {
    "titulo": "Senadora Hurtado confirma el retiro del artículo que eliminaba el descuento del 50% del SOAT para motos",
    "extracto": "Hasta ahora, los motociclistas en Colombia conservarán el descuento del 50% en el Seguro Obligatorio de Accidentes de Tránsito (SOAT). La senadora Norma Hurtado, del partido de La…",
    "enlace": "https://www.elcolombiano.com/colombia/soat-motos-descuento-50-por-ciento-ley-rescate-eliminar-articulo-BF44633705",
@@ -203,14 +733,14 @@
    "fecha": "2026-12-09T19:25:59Z"
   },
   {
-   "titulo": "Incendio consumió gallera en Bosconia, Cesar: 87 gallos habrían muerto calcinados en medio de las llamas",
-   "extracto": "La emergencia se registró el 7 de diciembre en un establecimiento ubicado a la salida del municipio.",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/incendio-consumio-gallera-en-bosconia-cesar-87-gallos-habrian-muerto-calcinados-en-medio-de-las-llamas-3608151",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19a7860e55f.png",
+   "titulo": "Pedro Almodóvar en todo su esplendor: 15 de sus películas se pueden ver en una retrospectiva en la Cinemateca de Bogotá",
+   "extracto": "Hasta el 23 de diciembre, estarán 'Todo sobre mi madre', 'Hable con ella', 'Volver', 'Dolor y gloria' y 'Los abrazos rotos', entre otras.",
+   "enlace": "https://www.eltiempo.com/cultura/cine-y-tv/pedro-almodovar-en-todo-su-esplendor-15-de-sus-peliculas-se-pueden-ver-en-una-retrospectiva-en-la-cinemateca-de-bogota-3608229",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b19dcd7debcd.r_d.810-205-0.jpeg",
    "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-09T19:16:05Z"
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-09T23:15:08Z"
   },
   {
    "titulo": "La movida política: el factor Aníbal Gaviria pone al Centro Democrático en un dilema frente a Creemos rumbo a 2027",
@@ -243,26 +773,6 @@
    "fecha": "2026-12-09T18:54:01Z"
   },
   {
-   "titulo": "Tragedia en el Día de Velitas en Aguachica (Cesar): un hombre habría muerto después que su pareja sentimental le atacara con un cuchillo en el pecho",
-   "extracto": "Según versiones preliminares, el hecho habría ocurrido tras una discusión entre la pareja a raíz de una interacción en redes sociales.",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/tragedia-en-el-dia-de-velitas-en-aguachica-cesar-un-hombre-habria-muerto-despues-que-su-pareja-sentimental-le-atacara-con-un-cuchillo-en-el-pecho-3608143",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19a494be110.png",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-09T18:50:00Z"
-  },
-  {
-   "titulo": "Cada 11 días cae en Cali un prófugo buscado por Interpol en el mundo: los detenidos son señalados de cometer homicidios, narcotráfico y abuso sexual",
-   "extracto": "Durante los primeros 22 meses de operación de la oficina en Cali, más de 50 delincuentes de ocho nacionalidades han sido capturados.",
-   "enlace": "https://www.eltiempo.com/colombia/cali/cada-11-dias-cae-en-cali-un-profugo-buscado-por-interpol-en-el-mundo-los-detenidos-son-senalados-de-cometer-homicidios-narcotrafico-y-abuso-sexual-3608132",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b199d6cbd2e2.r_d.839-181-0.png",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-09T18:47:29Z"
-  },
-  {
    "titulo": "SIC abre investigación a contratos de mantenimiento de radares de El Dorado por presuntas irregularidades",
    "extracto": "La Superintendencia de Industria y Comercio (SIC) abrió una investigación formal contra la Aeronáutica Civil (Aerocivil) por posibles irregularidades en la contratación destinada…",
    "enlace": "https://www.elcolombiano.com/colombia/sic-investigacion-contratos-mantenimiento-radares-el-dorado-tablazo-AE44626107",
@@ -273,16 +783,6 @@
    "fecha": "2026-12-09T18:32:37Z"
   },
   {
-   "titulo": "Fuera de peligro los cuatro militares que resultaron heridos tras ataque con drones en Pelaya, Cesar",
-   "extracto": "Dos de ellos sufrieron lesiones de mayor gravedad a raíz de las cargas lanzadas desde los aparatos no tripulados.",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/fuera-de-peligro-los-cuatro-militares-que-resultaron-heridos-tras-ataque-con-drones-en-pelaya-cesar-3608138",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/06/6a9d8f4be1e65.r_d.978-272-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-09T18:31:25Z"
-  },
-  {
    "titulo": "Gobierno De la Espriella y transportadores acuerdan revisar la fórmula del precio del diésel: Alza se aplaza",
    "extracto": "Tras la polémica por el desmonte del subsidio de combustibles en Colombia y el posible aumento del diésel, el Gobierno Nacional y los principales gremios transportadores acordaron…",
    "enlace": "https://www.elcolombiano.com/colombia/precio-diesel-colombia-gobierno-transportadores-formula-alza-acpm-OE44627797",
@@ -291,6 +791,26 @@
    "categoria": "colombia",
    "etiqueta": "Colombia",
    "fecha": "2026-12-09T18:27:53Z"
+  },
+  {
+   "titulo": "Alcalde de Bolivia descubrió irregularidades con una cámara oculta, confrontó a funcionaria y ordenó retirarla de la atención al público",
+   "extracto": "La trabajadora daba plazos de hasta 40 días para un trámite que, según la administración municipal, debía resolverse en 15 días hábiles.",
+   "enlace": "https://www.eltiempo.com/cultura/gente/alcalde-de-bolivia-descubrio-irregularidades-con-una-camara-oculta-confronto-a-funcionaria-y-ordeno-retirarla-de-la-atencion-al-publico-3608226",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19d3016a1e0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-09T22:16:38Z"
+  },
+  {
+   "titulo": "Bad Bunny es el icono del año según la revista TIME",
+   "extracto": "Bad Bunny fue elegido icono del año por TIME. La revista estadounidense destacó su impacto cultural global , su récord de reproducciones en Spotify y algunos hitos históricos que…",
+   "enlace": "https://www.elcolombiano.com/cultura/bad-bunny-icono-del-ano-revista-time-CH44616422",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/MYOB/badbunnyiconodelanorevistatime_52334409_20261209184634.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-09T21:36:56Z"
   },
   {
    "titulo": "Uribe rechazó proyecto para mantener millonaria nómina de la Contraloría: esto respondió Laverde",
@@ -313,24 +833,44 @@
    "fecha": "2026-12-09T17:09:35Z"
   },
   {
+   "titulo": "¿Christian Nodal se queda sin nombre? El artista está en una disputa legal con su papá por su nombre artístico",
+   "extracto": "El artista mexicano Christian Nodal está en medio de una disputa legal con su padre, Jesús Jaime González Terrazas, por el control de su nombre artístico. Su padre, que también es…",
+   "enlace": "https://www.elcolombiano.com/cultura/christian-nodal-disputa-legal-padre-control-nombre-artistico-EF44637300",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/437x300/0c0/0d0/center/11101/XUNE/christiannodaldisputalegalnombreartistico_52334415_20261209153725.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-09T20:59:28Z"
+  },
+  {
+   "titulo": "Barack Obama publicó su lista de canciones favoritas del 2026: Maluma, Manuel Turizo, Kapo y Ryan Castro aparecen en su playlist",
+   "extracto": "El expresidente de los Estados Unidos, Barack Obama, hizo pública su esperada selección musical correspondiente al año 2026, destacando una importante representación latina y en…",
+   "enlace": "https://www.elcolombiano.com/cultura/playlist-barack-obama-2026-maluma-manuel-turizo-kapo-ryan-castro-LF44636793",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/WOAT/obama-colombianos-favoritos-maluma-t_52338073_20261209154554.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-09T20:52:42Z"
+  },
+  {
    "titulo": "Estas son las empresas colombianas que Estados Unidos sacó de la lista OFAC: nueve están relacionadas con narco del Valle, ¿quién es?",
-   "extracto": "El Gobierno de Estados Unidos retiró de su lista de sancionados a 63 personas, empresas y embarcaciones, en una decisión que incluyó a varias sociedades colombianas que figuraban…",
+   "extracto": "El Gobierno de Estados Unidos retiró de su lista de sancionados a 63 personas, empresas y embarcaciones , en una decisión que incluyó a varias sociedades colombianas que figuraban…",
    "enlace": "https://www.elcolombiano.com/colombia/ee-uu-retiro-63-empresas-y-personas-de-la-lista-ofac-AH44617887",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/511x300/0c0/0d0/center/11101/QJPP/departamento-del-tesoro-estados-unid_52334633_20261209102748.png",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/511x300/0c0/0d0/center/11101/WNIK/lista-ofac-empresas-colombianas-que_52339736_20261209163029.jpg",
    "fuente": "El Colombiano",
    "categoria": "colombia",
    "etiqueta": "Colombia",
-   "fecha": "2026-12-09T16:42:21Z"
+   "fecha": "2026-12-09T16:51:43Z"
   },
   {
-   "titulo": "La historia de la ‘niña milagrosa’ de Cali: murió al cumplir un año y su tumba se llena de juguetes y peticiones",
-   "extracto": "En un cementerio de la capital del Valle del Cauca, visitantes dejan muñecos, flores y cartas como muestra de agradecimiento.",
-   "enlace": "https://www.eltiempo.com/cultura/gente/la-historia-de-la-nina-milagrosa-de-cali-murio-al-cumplir-un-ano-y-su-tumba-se-llena-de-juguetes-y-peticiones-3608161",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19bb38a7a7b.jpeg",
-   "fuente": "El Tiempo",
+   "titulo": "Shakira y Karol G, las únicas colombianas en el top 10 de giras más taquilleras del año, ¿cuánto ganaron?",
+   "extracto": "La revista Billboard acaba de publicar el listado de las 10 giras del año 2026 clasificado por ingresos globales acumulados. Un listado que debe llenar de orgullo al país porque…",
+   "enlace": "https://www.elcolombiano.com/cultura/shakira-karol-g-top-10-giras-mas-taquilleras-billboard-cuanto-ganaron-OE44629214",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/JKOK/shakira-y-karol-g-getty_52334289_20261209132111.png",
+   "fuente": "El Colombiano",
    "categoria": "cultura",
    "etiqueta": "Cultura",
-   "fecha": "2026-12-09T20:34:30Z"
+   "fecha": "2026-12-09T20:28:04Z"
   },
   {
    "titulo": "“Lo conozco muy bien”: expresidente catalán Carles Puigdemont habló de Xavier Vendrell, cercano a Verónica Alcocer",
@@ -343,36 +883,6 @@
    "fecha": "2026-12-09T16:02:54Z"
   },
   {
-   "titulo": "El desesperado llamado de una niña de 12 años tras esconderse en un clóset cuando ladrones entraron a robar a su casa: 'Ven mamá, por favor'",
-   "extracto": "La menor alertó a su madre y a la Policía durante el violento asalto en Córdoba, Argentina. Los delincuentes golpearon a su hermano de 18 años.",
-   "enlace": "https://www.eltiempo.com/cultura/gente/el-desesperado-llamado-de-una-nina-de-12-anos-tras-esconderse-en-un-closet-cuando-ladrones-entraron-a-robar-a-su-casa-ven-mama-por-favor-3608163",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19b1b6cf416.png",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-09T19:59:44Z"
-  },
-  {
-   "titulo": "Mujer perdió su trabajo en Popayán y usó las redes para impulsar su emprendimiento: 'Voy a estar recorriendo toda la ciudad'",
-   "extracto": "Sin empleo en diciembre, una mujer payanesa lanzó \"Antojados Popayán\" en Instagram para vender sándwiches.",
-   "enlace": "https://www.eltiempo.com/cultura/gente/mujer-perdio-su-trabajo-en-popayan-y-uso-las-redes-para-impulsar-su-emprendimiento-voy-a-estar-recorriendo-toda-la-ciudad-3608119",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b199972371a1.png",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-09T19:49:28Z"
-  },
-  {
-   "titulo": "La ‘conjetura de Hodge’ y otros problemas matemáticos que siguen desafiando a la ciencia",
-   "extracto": "Siete desafíos científicos ofrecen un millón de dólares a quienes logren demostrar sus soluciones.",
-   "enlace": "https://www.eltiempo.com/cultura/gente/la-conjetura-de-hodge-y-otros-problemas-matematicos-que-siguen-desafiando-a-la-ciencia-3608150",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19af8783601.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-09T19:47:26Z"
-  },
-  {
    "titulo": "Así es la nueva vida de los niños Mucutuy a tres años del accidente en el Amazonas: “Me siento orgullosa por salvarles la vida a mis hermanitos”",
    "extracto": "Tres años y medio después de sobrevivir 40 días en la selva amazónica, los cuatro hermanos Mucutuy tienen una decisión sobre su futuro: permanecerán juntos bajo el cuidado de su…",
    "enlace": "https://www.elcolombiano.com/colombia/mucutuy-asi-es-la-nueva-vida-de-los-ninos-tras-tres-anos-de-accidente-PH44616810",
@@ -381,36 +891,6 @@
    "categoria": "colombia",
    "etiqueta": "Colombia",
    "fecha": "2026-12-09T15:21:03Z"
-  },
-  {
-   "titulo": "Arsenal vs. Real Madrid: siga el minuto a minuto del partidazo de este miércoles en la Champions League",
-   "extracto": "Mbappé comanda el ataque del cuadro merengue en un partido clave en la Fase de Liga.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/arsenal-vs-real-madrid-siga-el-minuto-a-minuto-del-partidazo-de-este-miercoles-en-la-champions-league-3608153",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/04/08/67f5bfbec03ea.r_d.1272-714-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-09T19:18:49Z"
-  },
-  {
-   "titulo": "Shakira y Karol G, las únicas colombianas en el top 10 de giras más taquilleras del año, ¿cuánto ganaron?",
-   "extracto": "La revista Billboard acaba de publicar el listado de las 10 giras del año 2026 clasificado por ingresos globales acumulados. Un listado que debe llenar de orgullo al país porque…",
-   "enlace": "https://www.elcolombiano.com/cultura/shakira-karol-g-top-10-giras-mas-taquilleras-billboard-cuanto-ganaron-OE44629214",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/JKOK/shakira-y-karol-g-getty_52334289_20261209132111.png",
-   "fuente": "El Colombiano",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-09T18:59:42Z"
-  },
-  {
-   "titulo": "Hija de Yeison Jiménez recordó al cantante en su primer Día de Velitas sin él: ‘Gracias por haber sido un padre tan maravilloso’",
-   "extracto": "La familia se reunió para conmemorar la fecha y compartir recuerdos del intérprete de música popular.",
-   "enlace": "https://www.eltiempo.com/cultura/gente/hija-de-yeison-jimenez-recordo-al-cantante-en-su-primer-dia-de-velitas-sin-el-gracias-por-haber-sido-un-padre-tan-maravilloso-3608124",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19a4c7d9f33.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-09T18:58:25Z"
   },
   {
    "titulo": "Jaime Luis Lacouture, recordado por la captura de su escolta con dinero y propaganda electoral, renunció como veedor de la Procuraduría",
@@ -433,16 +913,6 @@
    "fecha": "2026-12-09T14:35:27Z"
   },
   {
-   "titulo": "Se revelan los audios del VAR con la polémica del partido América vs. Bucaramanga: ¿estuvo bien expulsado Tomás Ángel?",
-   "extracto": "El partido del martes tuvo una acción controvertida con la roja al cuadro escarlata.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/se-revelan-los-audios-del-var-con-la-polemica-del-partido-america-vs-bucaramanga-estuvo-bien-expulsado-tomas-angel-3608135",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b18b7429ba52.r_d.939-192-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-09T18:32:50Z"
-  },
-  {
    "titulo": "Bolívar tiene día cívico este 9 de diciembre por el ascenso del Real Cartagena: ¿qué servicios funcionarán?",
    "extracto": "Luego de 14 años, el Real Cartagena regresó a la primera división del fútbol colombiano. La noticia llenó de alegría a la ciudad y desató el jolgorio entre sus hinchas. La hazaña…",
    "enlace": "https://www.elcolombiano.com/colombia/dia-civico-bolivar-9-diciembre-ascenso-real-cartagena-servicios-disponibles-AH44613210",
@@ -451,16 +921,6 @@
    "categoria": "colombia",
    "etiqueta": "Colombia",
    "fecha": "2026-12-09T14:28:49Z"
-  },
-  {
-   "titulo": "'Deberíamos aprender en Europa': español se enamoró de Colombia y destacó la educación y los valores de los niños",
-   "extracto": "Héctor Pazos, conocido como el 'rolo-español', habló de la amabilidad de estos pequeños y de los principios que les inculcan sus padres.",
-   "enlace": "https://www.eltiempo.com/cultura/gente/deberiamos-aprender-en-europa-espanol-se-enamoro-de-colombia-y-destaco-la-educacion-y-los-valores-de-los-ninos-3608103",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b1997e62c7a3.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-09T18:27:42Z"
   },
   {
    "titulo": "¿Qué pasó con Wilson? Lesly Mucutuy habló sobre el perro que participó en el rescate de los niños tras 40 días en la selva",
@@ -481,56 +941,6 @@
    "categoria": "colombia",
    "etiqueta": "Colombia",
    "fecha": "2026-12-09T14:16:33Z"
-  },
-  {
-   "titulo": "BOGOSHORTS anunció los mejores cortometrajes de su edición 24: esta es la lista de ganadores",
-   "extracto": "El Festival de Cortos de Bogotá reunió 305 producciones de 50 países y entregó 27 reconocimientos a cortometrajes y talentos del cine.",
-   "enlace": "https://www.eltiempo.com/cultura/cine-y-tv/bogoshorts-anuncio-los-mejores-cortometrajes-de-su-edicion-24-esta-es-la-lista-de-ganadores-3608131",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b1998dc8b372.r_d.1499-1000-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-09T18:09:29Z"
-  },
-  {
-   "titulo": "Pedro T. Ramírez, ginecólogo: 'El cáncer de ovario no es invisible, da síntomas seis o nueve meses antes'",
-   "extracto": "El especialista advierte señales que pasan inadvertidas y explica cómo los tratamientos menos invasivos ayudan hoy a preservar la fertilidad femenina.",
-   "enlace": "https://www.eltiempo.com/cultura/gente/pedro-t-ramirez-ginecologo-el-cancer-de-ovario-no-es-invisible-da-sintomas-seis-o-nueve-meses-antes-3608117",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19964376df1.png",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-09T18:01:13Z"
-  },
-  {
-   "titulo": "Navidad 2026: ¿cómo preparar un delicioso flan napolitano sin horno para estas festividades y sorprender a sus invitados?",
-   "extracto": "En la temporada navideña, aumenta el interés por las recetas como el flan, un postre colorido y fácil de preparar.",
-   "enlace": "https://www.eltiempo.com/cultura/recetas/navidad-2026-como-preparar-un-delicioso-flan-napolitano-sin-horno-para-estas-festividades-y-sorprender-a-sus-invitados-3608126",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/08/21/6a88c262d5faf.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-09T17:58:35Z"
-  },
-  {
-   "titulo": "¿Es igual de saludable beber agua con gas que agua sin gas? Expertos explican cómo afecta la digestión, la hidratación y los dientes",
-   "extracto": "Especialistas explican qué ocurre en el organismo al consumir bebidas carbonatadas y cuándo conviene moderar su ingesta.",
-   "enlace": "https://www.eltiempo.com/cultura/gente/es-igual-de-saludable-beber-agua-con-gas-que-agua-sin-gas-expertos-explican-como-afecta-la-digestion-la-hidratacion-y-los-dientes-3608098",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19841e816f1.png",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-09T17:49:58Z"
-  },
-  {
-   "titulo": "Copa Intercontinental: Atlético Nacional y Once Caldas, los equipos colombianos que rozaron la gloria mundial",
-   "extracto": "En la historia del fútbol profesional colombiano, solo dos equipos lograron ganarse el derecho de disputar el trono global ante el campeón de Europa.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/copa-intercontinental-atletico-nacional-y-once-caldas-los-equipos-colombianos-que-rozaron-la-gloria-mundial-3608108",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b198f03f3847.png",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-09T17:45:00Z"
   },
   {
    "titulo": "Películas para ver antes de fin de año: las cinco más reproducidas en Mubi Colombia",
@@ -593,26 +1003,6 @@
    "fecha": "2026-12-09T12:46:28Z"
   },
   {
-   "titulo": "Hinchas de Millonarios arremetieron contra Alberto Gamero tras la eliminación luego de justificarse diciendo que 'Dios escogió a Bucaramanga'",
-   "extracto": "El técnico aseguró que Dios había escogido al Bucaramanga para llegar a la final. Sus declaraciones generaron rechazo entre los fanáticos.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/hinchas-de-millonarios-arremetieron-contra-alberto-gamero-tras-la-eliminacion-asi-reaccionaron-los-aficionados-tras-sus-declaraciones-sobre-dios-3608093",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b14d4c4173ae.r_d.818-370-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-09T16:41:47Z"
-  },
-  {
-   "titulo": "Escándalo en el fútbol europeo: Fiscalía imputa cargos a 20 personas, incluidos futbolistas, por amañar al menos 27 partidos",
-   "extracto": "Autoridades destapan red criminal dedicada a la manipulación de encuentros deportivos.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/escandalo-en-el-futbol-europeo-fiscalia-imputa-cargos-a-20-personas-incluidos-futbolistas-por-amanar-al-menos-27-partidos-3608084",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/12/16/69416f7d04afc.r_d.850-567-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-09T16:06:57Z"
-  },
-  {
    "titulo": "Papá de secretaria del Concejo de Cocorná murió quemado mientras desyerbaba un monte",
    "extracto": "Mientras estaba deshierbando un monte en su finca, en la ruralidad del municipio de Cocorná, Oriente antioqueño, un adulto mayor sufrió múltiples quemaduras que le ocasionaron la…",
    "enlace": "https://www.elcolombiano.com/antioquia/papa-de-la-secretaria-del-concejo-de-cocorna-antioquia-murio-luego-de-quemarse-HG44607437",
@@ -621,56 +1011,6 @@
    "categoria": "antioquia",
    "etiqueta": "Antioquia",
    "fecha": "2026-12-09T03:39:21Z"
-  },
-  {
-   "titulo": "¿Cuánto ganará el campeón de la Liga Betplay en este 2026?",
-   "extracto": "Bucaramanga ya está en la final y espera su rival para disputar la estrella.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/cuanto-ganara-el-campeon-de-la-liga-betplay-en-este-3608048",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b14c332a1c36.r_d.231-257-2.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-09T14:49:53Z"
-  },
-  {
-   "titulo": "Christian Eriksen anunció su retiro del fútbol profesional a los 34 años: 'Ningún médico me lo pidió'",
-   "extracto": "El histórico mediocampista de la selección de Dinamarca comunicó su adiós a través de un video en redes sociales y aclaró que su decisión es personal.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/christian-eriksen-anuncio-su-retiro-del-futbol-profesional-a-los-34-anos-ningun-medico-me-lo-pidio-3608043",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/06/09/6a2800de4b412.r_d.999-341-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-09T14:08:09Z"
-  },
-  {
-   "titulo": "Video | Linda Caicedo marcó gol en histórica goleada del Real Madrid femenino",
-   "extracto": "La jugadora colombiana se reportó con anotación en la liga española.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/video-linda-caicedo-marco-gol-en-historica-goleada-del-real-madrid-femenino-3608037",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b1959ced746e.r_d.734-819-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-09T13:59:04Z"
-  },
-  {
-   "titulo": "Alberto Gamero, director técnico de Millonarios, tras la eliminación del equipo ante Deportivo Cali en la Liga BetPlay: 'Dios escogió a Bucaramanga'",
-   "extracto": "El entrenador lamentó las oportunidades desperdiciadas ante Deportivo Cali y explicó qué espera para su continuidad en el club azul.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/alberto-gamero-director-tecnico-de-millonarios-tras-la-eliminacion-del-equipo-ante-deportivo-cali-en-la-liga-betplay-dios-escogio-a-bucaramanga-3608032",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/04/6a9b4fa08e741.r_d.760-496-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-09T13:44:42Z"
-  },
-  {
-   "titulo": "Palmer y Rogers generan escándalo en Chelsea al intentar ingresar a doce mujeres a un hotel",
-   "extracto": "La Policía tuvo que intervenir para desalojar a los futbolistas y acompañantes para evitar líos en el lugar.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/palmer-y-rogers-generan-escandalo-en-chelsea-al-intentar-ingresar-a-doce-mujeres-a-un-hotel-3608029",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/08/17/68a1f45fd8bfc.r_d.966-481-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-09T13:32:31Z"
   },
   {
    "titulo": "Magistrados de Corte Suprema emiten alerta sobre crisis de Jericó por Quebradona y piden conciliación",
@@ -863,16 +1203,6 @@
    "fecha": "2026-12-08T15:56:55Z"
   },
   {
-   "titulo": "Murió Gloria Polanco de Lozada, excongresista que sobrevivió casi siete años de secuestro de las Farc",
-   "extracto": "Este martes 8 de diciembre se conoció la muerte de Gloria Polanco de Lozada , exrepresentante a la Cámara por el departamento del Huila y víctima de casi siete años de secuestro…",
-   "enlace": "https://www.elcolombiano.com/colombia/muere-gloria-polanco-de-lozada-excongresista-huila-sobrevivio-siete-anos-secuestro-farc-FM44594551",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/RVWO/foto-murio-gloria-polanco-de-lozada_52329056_20261208084603.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-08T14:05:48Z"
-  },
-  {
    "titulo": "Murió Frank Miller, el dibujante de cómics detrás de Batman: El caballero de la noche regresa y Daredevil: ¿qué le pasó?",
    "extracto": "El genio del cómic falleció este domingo 6 de diciembre , a los 69 años. Su muerte fue anunciada a través de una publicación en su cuenta oficial de Instagram. Después, su hermano…",
    "enlace": "https://www.elcolombiano.com/cultura/frank-miller-muerte-comic-batman-PM44598205",
@@ -891,136 +1221,6 @@
    "categoria": "cultura",
    "etiqueta": "Cultura",
    "fecha": "2026-12-08T14:26:25Z"
-  },
-  {
-   "titulo": "Alivio para el Hospital San Rafael de Itagüí: recibió $2.000 millones para pagar parte de sus deudas. Faltan otros $46.000 millones",
-   "extracto": "El Hospital San Rafael de Itagüí anunció que recibió un giro de $2.000 millones por parte de la Secretaría Seccional de Salud y Protección Social de Antioquia, para alivianar un…",
-   "enlace": "https://www.elcolombiano.com/antioquia/hospital-san-rafael-de-itagui-recibio-giro-dos-mil-millones-CM44590130",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/400x300/0c0/0d0/center/11101/VQTQ/a20260710t040024-m-10-211-95-50-o3-9_52328044_20261207184416.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "antioquia",
-   "etiqueta": "Antioquia",
-   "fecha": "2026-12-07T23:51:25Z"
-  },
-  {
-   "titulo": "Camión se ‘prendió’ y se rodó cuando iba subiendo una loma de un barrio de Bello, Antioquia",
-   "extracto": "Tremendo susto se llevaron este 7 de diciembre los habitantes de un barrio de Bello luego de que se presentara una emergencia que pudo haber terminado en tragedia. Según…",
-   "enlace": "https://www.elcolombiano.com/antioquia/camion-incendiado-en-barrio-santa-rita-bello-antioquia-FN44587651",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/VYKO/bello1_52327584_20261207200615.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "antioquia",
-   "etiqueta": "Antioquia",
-   "fecha": "2026-12-07T23:08:27Z"
-  },
-  {
-   "titulo": "Tras desplazamiento de 524 personas, Ejército llegó a El Cedro y El Pueblito de Yarumal, Antioquia, ¿qué encontró?",
-   "extracto": "Luego de casi ocho días después de que los habitantes de los corregimientos El Cedro y El Pueblito de Yarumal tuvieran que abandonar sus hogares por los enfrentamientos y las…",
-   "enlace": "https://www.elcolombiano.com/antioquia/ejercito-nacional-llego-a-yarumal-antioquia-por-desplazamiento-de-personas-BN44581527",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/OULA/ejer1_52326610_20261207162837.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "antioquia",
-   "etiqueta": "Antioquia",
-   "fecha": "2026-12-07T21:45:52Z"
-  },
-  {
-   "titulo": "Video | Intendente de la Policía es viral tras abrazo de su perrita ‘Miel’ durante exposición para su curso de ascenso",
-   "extracto": "Un abrazo de una perrita llamada presuntamente ‘Miel’ detuvo por unos segundos la exposición de un intendente de la Policía Nacional y convirtió la grabación en un fenómeno viral…",
-   "enlace": "https://www.elcolombiano.com/colombia/video-intendente-policia-viral-interrumpido-abrazo-perrita-miel-exponia-curso-ascenso-FM44592362",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/QDDO/foto-video-intendente-de-la-policia_52328537_20261207225515.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-08T04:00:34Z"
-  },
-  {
-   "titulo": "El rastro del ELN detrás de la crisis que obligó a cerrar edificio de la U. Nacional",
-   "extracto": "El edificio de la Facultad de Derecho, Ciencias Políticas y Sociales de la Universidad Nacional, en Bogotá, tuvo que ser cerrado por seguridad y así se quedará al menos hasta el…",
-   "enlace": "https://www.elcolombiano.com/colombia/eln-responsable-detras-de-crisis-que-obligo-a-cerrar-edificio-de-la-u-nacional-MM44592493",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/533x300/0c0/0d0/center/11101/DEPH/tamanos-el-colombiano-2026-12-07t1_52328564_20261207195700.png",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-08T01:16:24Z"
-  },
-  {
-   "titulo": "Miembros del Inpec protestaron con un ataúd en Barranquilla tras ataques y amenazas: van 5 atentados",
-   "extracto": "Un ataúd simbólico acompañó este lunes 7 de diciembre el plantón con el que funcionarios del Instituto Nacional Penitenciario y Carcelario (Inpec) salieron a las calles de…",
-   "enlace": "https://www.elcolombiano.com/colombia/video-miembros-inpec-protestan-ataud-barranquilla-ataques-amenazas-van-5-atentados-GN44587634",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/449x300/0c0/0d0/center/11101/SOHG/foto-miembros-del-inpec-protestaron_52327576_20261207192327.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-08T00:43:50Z"
-  },
-  {
-   "titulo": "Subteniente secuestrada reapareció y habla de ilegal “juicio revolucionario” del ELN",
-   "extracto": "El ELN volvió a atribuirse facultades de justicia que no tiene. Esta vez, la guerrilla sometió a un supuesto “juicio revolucionario” a la subteniente del Ejército María Camila…",
-   "enlace": "https://www.elcolombiano.com/colombia/subteniente-secuestrada-reaparecio-y-habla-de-ilegal-juicio-revolucionario-del-eln-GM44590655",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/VNYT/des-deben-estar-sometidas-a-la-const_52328370_20261207185431.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-08T00:11:22Z"
-  },
-  {
-   "titulo": "Asodiplo denuncia irregularidades en cambios de embajadores y pide intervención de la Procuraduría",
-   "extracto": "Los cambios de embajadores del Gobierno nacional generaron un reclamo de la Asociación Diplomática y Consular de Colombia (Asodiplo). En un comunicado, la organización denunció…",
-   "enlace": "https://www.elcolombiano.com/colombia/asodiplo-denuncia-irregularidades-cambios-embajadores-colombia-LN44587927",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/533x300/0c0/0d0/center/11101/XEPH/tamanos-el-colombiano-2026-12-07t1_52327344_20261207185251.png",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-08T00:01:48Z"
-  },
-  {
-   "titulo": "Tribunal revocó fallo que obligaba a De la Espriella a devolver las piezas retiradas del Museo Nacional",
-   "extracto": "Un giro ha dado el caso que obligó al gobierno de Abelardo de la Espriella a restituir las 64 piezas que inicialmente habían sido retiradas de las salas del Museo Nacional el…",
-   "enlace": "https://www.elcolombiano.com/colombia/revocan-fallo-gobierno-devolver-piezas-retiradas-museo-nacional-AN44586987",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/414x300/0c0/0d0/center/11101/UKUP/foto-presidente-de-la-espriella-habr_52327383_20261207190441.webp",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-07T23:43:23Z"
-  },
-  {
-   "titulo": "Cancillería abre investigación a García-Peña y Julio Roberto Arboleda por presunto uso indebido de bienes de la Embajada en EE. UU.",
-   "extracto": "La Cancillería abrió una investigación disciplinaria contra el exembajador de Colombia en Estados Unidos, Daniel García-Peña Jaramillo, y el auxiliar de misión diplomática Julio…",
-   "enlace": "https://www.elcolombiano.com/colombia/cancilleria-investigacion-garcia-pena-julio-roberto-arboleda-MN44588163",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/533x300/0c0/0d0/center/11101/FEPH/tamanos-el-colombiano-2026-12-07t1_52327610_20261207175141.png",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-07T23:00:26Z"
-  },
-  {
-   "titulo": "“Yo sí conecté el cerebro con el clítoris”: Deicy Jiménez arremete contra Gustavo Petro y dice que le da “pena” haber tenido encuentros con él",
-   "extracto": "Deicy Jiménez volvió a pronunciarse contra el expresidente Gustavo Petro este lunes 7 de diciembre, luego de que el exmandatario publicara un mensaje en el que se refirió a la…",
-   "enlace": "https://www.elcolombiano.com/colombia/sexo-contratos-deicy-jimenez-gustavo-petro-pelea-DN44583550",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/414x300/0c0/0d0/center/11101/STIW/image-2026-12-07t171627-063_52326727_20261207171814.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-07T22:46:52Z"
-  },
-  {
-   "titulo": "Colombia vende más carros eléctricos justo cuando se acaba la energía en El Niño, ¿cuánto consumen?",
-   "extracto": "Colombia entró a diciembre con la temporada seca en marcha y el fenómeno de El Niño en su etapa más dura. Según el Ideam, diciembre de 2026 y enero de 2027 son los meses más…",
-   "enlace": "https://www.elcolombiano.com/colombia/carros-electricos-colombia-consumo-energia-riesgos-el-nino-2027-OD44568688",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/461x300/0c0/0d0/center/11101/EYYM/carros-electricos-medellin-colombia_52324403_20261207143335.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-07T22:29:50Z"
-  },
-  {
-   "titulo": "¿Cuáles alimentos y productos de la canasta familiar aumentarían más si el diésel sube a $16.000 en 2027?",
-   "extracto": "El posible aumento del diésel hasta los $16.000 por galón al cierre de 2027 tendría impactos tanto en los transportadores de carga como en los precios de los alimentos y otros…",
-   "enlace": "https://www.elcolombiano.com/colombia/diesel-subida-precio-alimentos-canasta-familiar-colombia-transporte-GN44583162",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/414x300/0c0/0d0/center/11101/WMOP/inflacion-medellin-colombia_52326770_20261207170458.webp",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-07T22:09:16Z"
   },
   {
    "titulo": "Documental que conmocionó al mundo está gratuito en YouTube",
@@ -1073,16 +1273,6 @@
    "fecha": "2026-12-07T21:25:12Z"
   },
   {
-   "titulo": "La historia del libro de Marvel Moreno que cuestionó a las élites y que ahora es una serie de Netflix",
-   "extracto": "Sin motivación alguna, Marvel Moreno escribió su primera novela. En una conversación que sostuvo en 1988, apenas un año después de la publicación del libro, con Fabio Rodríguez…",
-   "enlace": "https://www.elcolombiano.com/cultura/marvel-moreno-en-diciembre-llegaban-las-brisas-serie-historia-EG44535760",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/RPKA/marvel-moreno_52318440_20261206201152.png",
-   "fuente": "El Colombiano",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-07T20:07:22Z"
-  },
-  {
    "titulo": "¿Qué ver en Navidad? Estas son las películas y series imperdibles para disfrutar durante las vacaciones",
    "extracto": "Es Navidad y, al igual que en años anteriores, volvió el momento de buscar las películas y series que servirán para, además de llenar las horas de las vacaciones de fin de año…",
    "enlace": "https://www.elcolombiano.com/cultura/que-ver-navidad-peliculas-series-recomendadas-vacaciones-diciembre-FD44560713",
@@ -1091,46 +1281,6 @@
    "categoria": "cultura",
    "etiqueta": "Cultura",
    "fecha": "2026-12-07T19:26:15Z"
-  },
-  {
-   "titulo": "Globos de Oro 2027: La Odisea lidera las nominaciones; conozca la lista completa",
-   "extracto": "Inicia la antesala de la mejor temporada del año para los cinéfilos: la de premios. Este lunes se anunciaron los nominados a los G lobo de Oro 2027 , los premios que reconocen…",
-   "enlace": "https://www.elcolombiano.com/cultura/globos-de-oro-2027-nominados-lista-completa-CB44544226",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/414x300/0c0/0d0/center/11101/OWHP/ct-54129-msg-51117366-20260714144236_52319231_20261207085250.webp",
-   "fuente": "El Colombiano",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-07T19:12:39Z"
-  },
-  {
-   "titulo": "Velitas con el Ferxxo: así será el concierto gratis que Feid dará hoy en el parque de Boston",
-   "extracto": "Este lunes 7 de diciembre, mientras Medellín prende velitas en balcones, aceras y parques, Feid se subirá a una tarima en el parque de Boston, en el centro de la ciudad, para…",
-   "enlace": "https://www.elcolombiano.com/cultura/ferxxo-concierto-gratis-feid-parque-de-boston-medellin-velitas-KB44546639",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/440x300/0c0/0d0/center/11101/TVDC/whatsapp-image-2026-12-07-at-09-21_52319744_20261207092811.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-07T15:53:23Z"
-  },
-  {
-   "titulo": "¿Cuáles fueron los mejores libros de 2026? Estos son siete títulos recomendados",
-   "extracto": "El 2026 fue un año de contrastes para la literatura. Mientras las plataformas digitales multiplicaron las recomendaciones, los clubes de lectura ganaron visibilidad, los…",
-   "enlace": "https://www.elcolombiano.com/cultura/mejores-libros-2026-seleccion-JG44536258",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/IYKO/libros_52318608_20261206203931.png",
-   "fuente": "El Colombiano",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-07T01:39:26Z"
-  },
-  {
-   "titulo": "¿Por qué Bruno Mars es considerado uno de los mejores artistas en vivo del mundo?",
-   "extracto": "A finales de agosto, el rapero estadounidense Joe Budden habló en su pódcast sobre Bruno Mars. “He recibido cinco llamadas, de personas totalmente ajenas entre sí, que quieren ver…",
-   "enlace": "https://www.elcolombiano.com/cultura/bruno-mars-concierto-the-romantic-tour-EG44535331",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/448x300/0c0/0d0/center/11101/QCQM/imagen-gettyimages-1517303729_52318397_20261207101617.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-07T00:20:15Z"
   },
   {
    "titulo": "Luis Miguel volvió con Mi gran amor , su primera canción nueva en nueve años",
