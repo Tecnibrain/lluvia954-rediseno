@@ -1,7 +1,27 @@
 {
- "actualizado": "2026-12-17T00:01:15.632337Z",
- "total": 156,
+ "actualizado": "2026-12-17T05:46:59.922628Z",
+ "total": 152,
  "noticias": [
+  {
+   "titulo": "Qué crueldad: pólvora ya deja al menos 16 animales salvajes muertos en Antioquia",
+   "extracto": "Las celebraciones de Navidad y fin de año con pólvora están dejando graves consecuencias para los animales en Antioquia. Al menos 75 animales silvestres han resultado afectados…",
+   "enlace": "https://www.elcolombiano.com/antioquia/polvora-deja-diesciseis-animales-salvajes-muertos-en-antioquia-2026-NM44956920",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/VKLH/zorro-2_52404197_20261216205733.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "antioquia",
+   "etiqueta": "Antioquia",
+   "fecha": "2026-12-17T02:13:55Z"
+  },
+  {
+   "titulo": "El último deseo de Wilson Tamayo: ser enterrado con su camiseta de misionero y la medalla de la Virgen",
+   "extracto": "Wilson Tamayo Zuluaga, el subdirector general de la comunidad católica Lazos de Amor Mariano será enterrado obedeciendo a su última voluntad: vestido con su camiseta de misionero…",
+   "enlace": "https://www.elcolombiano.com/antioquia/ultimo-deseo-wilson-tamayo-exequias-entierro-medellin-AM44952882",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/SRKO/wilson_52403762_20261216191936.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "antioquia",
+   "etiqueta": "Antioquia",
+   "fecha": "2026-12-17T00:29:44Z"
+  },
   {
    "titulo": "¿Con el auxilio de transporte de 2027 alcanzaría para viajar todo un mes en el Metro? Así serían las cuentas en el Valle de Aburrá",
    "extracto": "Las reuniones para lograr un acuerdo por el aumento del salario mínimo llegaron a su fin para una cifra final de $1.927.746, junto con el auxilio de transporte fijado en $294.254…",
@@ -63,6 +83,16 @@
    "fecha": "2026-12-16T20:47:26Z"
   },
   {
+   "titulo": "Primer caso de prompt injection en Colombia: una instrucción oculta en una tutela intentó manipular la IA de la justicia",
+   "extracto": "Una madre acudió a la justicia para reclamar el pago retroactivo de la pensión de sobrevivientes de su hija menor de edad, por la muerte de su padre. En la respuesta que…",
+   "enlace": "https://www.elcolombiano.com/colombia/prompt-injection-colombia-instruccion-oculta-tutela-manipular-ia-justicia-MM44955458",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/414x300/0c0/0d0/center/11101/TGNT/e-prompt-injection-en-colombia-una-i_52403958_20261216205427.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-17T01:57:16Z"
+  },
+  {
    "titulo": "Alex Flórez, del Pacto Histórico, fue llamado a juicio por violencia intrafamiliar agravada",
    "extracto": "Alex Flórez irá a juicio por el presunto delito de violencia intrafamiliar agravada. La Sala Especial de Instrucción de la Corte Suprema de Justicia dejó en firme la acusación…",
    "enlace": "https://www.elcolombiano.com/antioquia/alex-florez-llamado-a-juicio-corte-suprema-caso-violencia-intrafamiliar-NI44919015",
@@ -83,14 +113,94 @@
    "fecha": "2026-12-16T17:20:03Z"
   },
   {
-   "titulo": "El Plan de Ordenamiento Terriotorial, POT, para Cartagena sortea pulso judicial y sigue vivo en el Concejo Distrital",
+   "titulo": "Santa Fe prepara festejo en Bogotá: este jueves celebrará con sus hinchas en el Simón Bolívar",
+   "extracto": "El equipo cardenal regresa de Bucaramanga con la estrella 11.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-prepara-festejo-en-bogota-este-jueves-celebrara-con-sus-hinchas-en-el-simon-bolivar-3609954",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/17/6b236e49ccf42.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-17T05:09:05Z"
+  },
+  {
+   "titulo": "¡Santa Fe hizo el milagro! Igualó la serie ante Bucaramanga y ganó la final por penaltis",
+   "extracto": "En un partido dramático, los cardenales hicieron lo imposible, igualaron la serie contra Bucaramanga y por penaltis lograron la estrella.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-hizo-el-milagro-igualo-la-serie-ante-bucaramanga-y-gano-la-final-por-penaltis-3609952",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23643b60b7d.r_d.640-360-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-17T04:26:18Z"
+  },
+  {
+   "titulo": "Santa Fe no solo se quedó con la gloria: este es el millonario premio económico que ganó tras consagrarse campeón de la Liga",
+   "extracto": "El León clasificó a la fase de grupos de la Copa Libertadores 2027.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-no-solo-se-quedo-con-la-gloria-este-es-el-millonario-premio-economico-que-gano-tras-consagrarse-campeon-de-la-liga-3609951",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23635fe503a.r_d.902-1178-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-17T04:23:07Z"
+  },
+  {
+   "titulo": "El Plan de Ordenamiento Territorial, POT, para Cartagena sortea pulso judicial y sigue vivo en el Concejo Distrital",
    "extracto": "La puja por el modelo de ciudad que regirá a Cartagena hacia 2040 libró en las últimas horas un nuevo capítulo, esta vez, en estrados judiciales.",
    "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/el-plan-de-ordenamiento-terriotorial-pot-para-cartagena-sortea-pulso-judicial-y-sigue-vivo-en-el-concejo-distrital-3609906",
    "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b231de0677d5.r_d.628-411-0.jpeg",
    "fuente": "El Tiempo",
    "categoria": "colombia",
    "etiqueta": "Colombia",
-   "fecha": "2026-12-16T23:37:41Z"
+   "fecha": "2026-12-17T00:13:52Z"
+  },
+  {
+   "titulo": "¿Dónde está Sandra Ramírez? JEP la busca en medio de denuncias por abusos sexuales en las Farc",
+   "extracto": "La exsenadora de las Farc Sandra Ramírez estaría en el Espacio Territorial de Capacitación y Reincorporación (ETCR) de Tierra Grata, ubicado en Manaure, Cesar, y no en Bogotá…",
+   "enlace": "https://www.elcolombiano.com/colombia/sandra-ramirez-jep-no-sabe-donde-esta-la-busca-NM44951387",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/562x300/0c0/0d0/center/11101/IPFU/sandra-ramirez-exfarc_52403476_20261216183311.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-17T00:10:29Z"
+  },
+  {
+   "titulo": "Franco Fagúndez bañó de cerveza a Pablo Repetto y le 'cobró' discutida decisión en Santa Fe: 'Se dio cuenta en el último partido'",
+   "extracto": "El uruguayo fue clave para ganar la estrella 11. Anotó un gol en la final y convirtió su penalti.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/franco-fagundez-bano-de-cerveza-a-pablo-repetto-y-le-cobro-discutida-decision-en-santa-fe-se-dio-cuenta-en-el-ultimo-partido-3609950",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b235f495cdec.r_d.956-405-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-17T04:07:55Z"
+  },
+  {
+   "titulo": "Así quedaron los cupos a torneos internacionales: América, de carambola, a Copa Libertadores; Bucaramanga, a Sudamericana",
+   "extracto": "Santa Fe, el nuevo campeón, acompañará al Junior de Barranquilla en la fase de grupos del máximo torneo continental.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/asi-quedaron-los-cupos-a-torneos-internacionales-america-de-carambola-a-copa-libertadores-bucaramanga-a-sudamericana-3609949",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/16/6b235543002da.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-17T04:04:04Z"
+  },
+  {
+   "titulo": "Santa Fe, con épica y corazón: los valientes leones rugieron más fuerte que nunca y son campeones",
+   "extracto": "En un partido dramático, los cardenales hicieron lo imposible, igualaron la serie contra Bucaramanga y por penaltis lograron la estrella.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-hizo-el-milagro-la-hazana-y-la-epica-los-valientes-leones-rugieron-mas-fuerte-que-nunca-y-son-campeones-3609942",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/16/6b235b5390fb5.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-17T03:47:57Z"
+  },
+  {
+   "titulo": "Hugo Rodallega, eufórico tras el título de Liga de Santa Fe: 'Sabíamos que teníamos la capacidad de remontar la final'",
+   "extracto": "El León se coronó campeón de la Liga tras vencer a Bucaramanga en la tanda de penaltis.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/hugo-rodallega-euforico-tras-el-titulo-de-liga-de-santa-fe-sabiamos-que-teniamos-la-capacidad-de-remontar-la-final-3609946",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/16/6b235545da342.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-17T03:26:51Z"
   },
   {
    "titulo": "¿Con el auxilio de transporte de 2027 alcanzaría para viajar todo un mes en el Metro? Así serían las cuentas en el Valle de Aburrá",
@@ -111,6 +221,16 @@
    "categoria": "colombia",
    "etiqueta": "Colombia",
    "fecha": "2026-12-16T23:20:00Z"
+  },
+  {
+   "titulo": "Capturan a Yahir Acuña, alcalde de Sincelejo, por líos en convenios que suman $6.146 millones",
+   "extracto": "El alcalde de Sincelejo, Yahir Acuña, fue capturado este miércoles tras ser denunciado por presuntas irregularidades en el cuerpo de Bomberos de esa ciudad durante su gestión. Lea…",
+   "enlace": "https://www.elcolombiano.com/colombia/yahir-acuna-fue-capturado-por-que-LK44931921",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/460x300/0c0/0d0/center/11101/PSNS/yahir-acuna-alcalde-sincelejo_52400672_20261216150612.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-16T23:10:12Z"
   },
   {
    "titulo": "Irresponsabilidad sobre dos ruedas: motociclista lanzó voladores mientras realizaba maniobras peligrosas en Medellín",
@@ -161,6 +281,16 @@
    "categoria": "colombia",
    "etiqueta": "Colombia",
    "fecha": "2026-12-16T22:52:47Z"
+  },
+  {
+   "titulo": "Santa Fe logró la heroica en la final y se coronó campeón de Colombia: video de los goles en la increíble remontada contra Bucaramanga",
+   "extracto": "Fabry Castro abrió el marcador con un remate de más de 35 metros. El cardenal remontó en el segundo tiempo y ganó en los penaltis.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-bucaramanga-vs-santa-fe-video-de-los-goles-del-partido-de-la-final-de-vuelta-de-la-liga-betplay-3609930",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/16/6b233f708bdf5.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-17T02:45:39Z"
   },
   {
    "titulo": "Déficit de 100.000 efectivos de Fuerza Pública empezó en Acuerdo de Paz con Farc, según Acore",
@@ -233,6 +363,16 @@
    "fecha": "2026-12-16T22:00:50Z"
   },
   {
+   "titulo": "Comisión Arbitral responde al Once Caldas y revela audios del VAR de una polémica jugada en la final de la Copa BetPlay contra América",
+   "extracto": "El club blanco había solicitado la revisión de una posible mano de Dany Rosero.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/comision-arbitral-responde-al-once-caldas-y-revela-audios-del-var-de-una-polemica-jugada-en-la-final-de-la-copa-betplay-contra-america-3609934",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21f2054152a.r_d.513-248-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-17T01:45:43Z"
+  },
+  {
    "titulo": "Video | Miedo en el aire: vuelo Bogotá-Cúcuta de JetSmart tuvo que devolverse tras dos intentos de aterrizaje, ¿qué pasó?",
    "extracto": "El vuelo 5640 de JetSmart regresó recientemente a Bogotá a las 7:42 de la mañana, luego de que la aeronave no lograra aterrizar en el aeropuerto internacional Camilo Daza de…",
    "enlace": "https://www.elcolombiano.com/colombia/video-miedo-aire-vuelo-bogota-cucuta-jetsmart-devuelve-dos-intentos-aterrizaje-que-paso-DK44933743",
@@ -261,16 +401,6 @@
    "categoria": "colombia",
    "etiqueta": "Colombia",
    "fecha": "2026-12-16T21:26:50Z"
-  },
-  {
-   "titulo": "Capturan a Yahir Acuña, alcalde de Sincelejo, por líos en convenios que suman $6.146 millones",
-   "extracto": "El alcalde de Sincelejo, Yahir Acuña, fue capturado este miércoles tras ser denunciado por presuntas irregularidades en el cuerpo de Bomberos de esa ciudad durante su gestión. Lea…",
-   "enlace": "https://www.elcolombiano.com/colombia/yahir-acuna-fue-capturado-por-que-LK44931921",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/460x300/0c0/0d0/center/11101/PSNS/yahir-acuna-alcalde-sincelejo_52400672_20261216150612.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-16T21:23:51Z"
   },
   {
    "titulo": "Video | Ciudadano cubano enfrentó a manifestantes frente a la Embajada de Cuba en Bogotá: “Aprenda la historia”",
@@ -303,6 +433,16 @@
    "fecha": "2026-12-16T21:16:25Z"
   },
   {
+   "titulo": "¿Era tarjeta roja? Fredy Hinestroza es expulsado en el Bucaramanga y le pone tintes de drama a la final de la Liga contra Santa Fe (video)",
+   "extracto": "El zurdo vio la cartulina en el minuto 24 del primer tiempo por una falta sobre Daniel Torres.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/era-tarjeta-roja-fredy-hinestroza-es-expulsado-en-el-bucaramanga-y-le-pone-tintes-de-drama-a-la-final-de-la-liga-contra-santa-fe-video-3609924",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/10/04/6ac2fdae604b2.r_d.659-842-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-17T01:14:05Z"
+  },
+  {
    "titulo": "Explosión en laboratorio farmacéutico de Guarne, Antioquia, dejó tres lesionados",
    "extracto": "La falla de uno de un equipo esterilizador provocó una explosión en un laboratorio farmacéutico en el municipio de Guarne, Oriente antioqueño, incidente que dejó tres personas…",
    "enlace": "https://www.elcolombiano.com/antioquia/explosion-en-laboratorio-farmaceutico-de-guarne-antioquia-PJ44902814",
@@ -311,6 +451,26 @@
    "categoria": "antioquia",
    "etiqueta": "Antioquia",
    "fecha": "2026-12-16T13:04:56Z"
+  },
+  {
+   "titulo": "'Cuando el ego se sienta en la silla equivocada': el libro que analiza los riesgos del poder en las empresas",
+   "extracto": "¿Qué ocurre cuando tener la razón importa más que encontrar la mejor respuesta? Sonia Perdomo aborda esta pregunta en un libro sobre ego y gobierno.",
+   "enlace": "https://www.eltiempo.com/cultura/musica-y-libros/cuando-el-ego-se-sienta-en-la-silla-equivocada-el-libro-que-analiza-los-riesgos-del-poder-en-las-empresas-3609909",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2022/03/07/6226c2dd90912.r_d.350-263-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-17T00:21:15Z"
+  },
+  {
+   "titulo": "El proceso de una mujer para borrar 250 tatuajes que se hizo bajo presión: 'Quiero recuperar mi cuerpo'",
+   "extracto": "Lo que comenzó como una relación sentimental terminó convirtiéndose en una experiencia de control que afectó su vida familiar, laboral y personal.",
+   "enlace": "https://www.eltiempo.com/cultura/gente/el-proceso-de-una-mujer-para-borrar-250-tatuajes-que-se-hizo-bajo-presion-quiero-recuperar-mi-cuerpo-3609915",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/16/6b2327f00c90d.png",
+   "fuente": "El Tiempo",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-17T00:20:55Z"
   },
   {
    "titulo": "Video | Incautaron 1.6 toneladas de marihuana transportada en canecas por el río Caquetá: dos personas fueron capturadas",
@@ -341,16 +501,6 @@
    "categoria": "cultura",
    "etiqueta": "Cultura",
    "fecha": "2026-12-16T23:38:00Z"
-  },
-  {
-   "titulo": "Bucaramanga vs. Santa Fe, partido de vuelta de la final del fútbol colombiano: minuto a minuto",
-   "extracto": "El juego se llevará a cabo en el estadio Américo Montanini.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/bucaramanga-vs-santa-fe-partido-de-vuelta-de-la-final-del-futbol-colombiano-minuto-a-minuto-3609841",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/13/6b1f6b893fb81.r_d.897-522-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-16T23:27:53Z"
   },
   {
    "titulo": "Primicia | Henao no acepta renuncia de gerente del Fondo Milagro en Risaralda: “Ella es fundamental”",
@@ -403,16 +553,6 @@
    "fecha": "2026-12-16T21:38:14Z"
   },
   {
-   "titulo": "Tensión en la Dimayor: Eduardo Pimentel acusa a Tulio Gómez y pide intervención de la SIC por derechos de TV",
-   "extracto": "A días de una asamblea decisiva, los clubes pequeños y el G8 chocan. El dirigente de Boyacá Chicó denunció presunta compra de votos.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/tension-en-la-dimayor-eduardo-pimentel-acusa-a-tulio-gomez-y-pide-intervencion-de-la-sic-por-derechos-de-tv-3609879",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/11/6b1caab15adbd.r_d.204-476-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-16T21:33:07Z"
-  },
-  {
    "titulo": "Una novela colombiana compite por un premio de un millón de euros en España",
    "extracto": "El galardón, dotado con un millón de euros para la novela ganadora, incorpora por primera vez esta fase intermedia antes de definir a los cinco finalistas. En esa primera lista…",
    "enlace": "https://www.elcolombiano.com/cultura/novela-colombiana-compite-premio-aena-narrativa-hispanoamericana-millon-euros-DK44931750",
@@ -441,16 +581,6 @@
    "categoria": "colombia",
    "etiqueta": "Colombia",
    "fecha": "2026-12-16T17:25:50Z"
-  },
-  {
-   "titulo": "La Fifa reformará su controversial Premio de la Paz después de entregarlo a Donald Trump justo antes del Mundial 2026",
-   "extracto": "El Premio Fifa de la Paz nació en noviembre de 2025.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/la-fifa-reformara-su-controversial-premio-de-la-paz-despues-de-entregarlo-a-donald-trump-justo-antes-del-mundial-3609876",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/12/05/69331a8cb411e.r_d.536-95-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-16T21:19:51Z"
   },
   {
    "titulo": "Tractomulas en carretera: los errores que jamás debe cometer",
@@ -513,16 +643,6 @@
    "fecha": "2026-12-16T16:27:04Z"
   },
   {
-   "titulo": "¿Cuántos goles le faltan a Cristiano Ronaldo para llegar a 1.000? El portugués marca un nuevo doblete con Al-Nassr",
-   "extracto": "El capitán de Al-Nassr firmó otro doblete en Arabia Saudita y podría sumar nuevas anotaciones antes de despedir el año.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/cristiano-ronaldo-marco-dos-goles-ante-al-fayha-llego-a-991-y-quedo-a-nueve-de-los-mil-tantos-oficiales-3609861",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/10/20/6ad7d98a366b6.r_d.1114-1123-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-16T20:23:29Z"
-  },
-  {
    "titulo": "Festival Centro 2027: fechas, escenarios y primeros artistas de su edición número 18 en Bogotá",
    "extracto": "Del 11 al 14 de febrero, el festival reunirá 41 propuestas musicales en el Teatro La FUGA y La Milla del Bronx Distrito Creativo.",
    "enlace": "https://www.eltiempo.com/cultura/musica-y-libros/festival-centro-2027-fechas-escenarios-y-primeros-artistas-de-su-edicion-numero-18-en-bogota-3609857",
@@ -553,16 +673,6 @@
    "fecha": "2026-12-16T19:41:36Z"
   },
   {
-   "titulo": "Tres recetas para preparar en esta Navidad: dos clásicos infaltables y una innovadora forma de hacer buñuelos",
-   "extracto": "La chef y educadora gastronómica Laura Insignares nos compartió platos para sorprender en las Novenas y en las reuniones de fin de año.",
-   "enlace": "https://www.eltiempo.com/cultura/gastronomia/tres-recetas-para-preparar-en-esta-navidad-dos-clasicos-infaltables-y-una-innovadora-forma-de-hacer-bunuelos-3609798",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/16/6b22c634c2c95.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-16T19:37:24Z"
-  },
-  {
    "titulo": "Elogian a niños jugando en la calle y cocinando sin celulares: ‘Esa es la infancia que nosotros tenemos que tener, qué belleza’",
    "extracto": "Un video grabado en Dosquebradas, Risaralda, despertó comentarios sobre los espacios de juego y las experiencias de la niñez.",
    "enlace": "https://www.eltiempo.com/cultura/gente/elogian-a-ninos-jugando-en-la-calle-y-cocinando-sin-celulares-esa-es-la-infancia-que-nosotros-tenemos-que-tener-que-belleza-3609835",
@@ -571,16 +681,6 @@
    "categoria": "cultura",
    "etiqueta": "Cultura",
    "fecha": "2026-12-16T19:21:33Z"
-  },
-  {
-   "titulo": "Abuelita hincha del Bucaramanga espera la segunda estrella contra Santa Fe: 'Antes de morirme, el equipo es campeón'",
-   "extracto": "La emoción de doña Nubia refleja la esperanza de miles de seguidores que esperan ver al equipo santandereano levantar nuevamente el trofeo.",
-   "enlace": "https://www.eltiempo.com/cultura/gente/abuelita-hincha-del-bucaramanga-espera-la-segunda-estrella-contra-santa-fe-antes-de-morirme-el-equipo-es-campeon-3609821",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/16/6b22dbcee1a75.png",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-16T19:01:53Z"
   },
   {
    "titulo": "¿Por qué bailamos con las tías el ‘Baión de Madrid’ cada diciembre? El origen de una canción que atraviesa generaciones",
@@ -603,36 +703,6 @@
    "fecha": "2026-12-16T14:44:11Z"
   },
   {
-   "titulo": "Presidente de Ferrari estalla tras la escandalosa salida del jefe de la escudería, Fred Vasseur",
-   "extracto": "John Elkann no se quedó con nada.",
-   "enlace": "https://www.eltiempo.com/deportes/automovilismo/presidente-de-ferrari-estalla-tras-la-escandalosa-salida-del-jefe-de-la-escuderia-fred-vasseur-3609823",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/14/6b1fd8f9178ae.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-16T18:29:54Z"
-  },
-  {
-   "titulo": "PSG derrota al Mamelodi Sundowns en Doha y consigue su segundo título consecutivo de la Copa Intercontinental",
-   "extracto": "Ferrán Torres y Ndjantou marcaron en la final disputada en Catar, donde el equipo francés confirmó su dominio internacional.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/psg-derrota-al-mamelodi-sundowns-en-doha-y-consigue-su-segundo-titulo-consecutivo-de-la-copa-intercontinental-3609824",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/16/6b22d6d3689e5.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-16T18:25:59Z"
-  },
-  {
-   "titulo": "Atlético Bucaramanga mete a dos figuras en el top 10 de los más valiosos de la Liga BetPlay antes de la final contra Santa Fe",
-   "extracto": "A pocas horas de definir el título del fútbol colombiano, la última actualización de valores de mercado confirmó el gran momento del 'Leopardo'",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-bucaramanga-mete-a-dos-figuras-en-el-top-10-de-los-mas-valiosos-de-la-liga-betplay-antes-de-la-final-contra-santa-fe-3609804",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/13/6b1f4dbd4b8f2.r_d.838-420-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-16T18:01:00Z"
-  },
-  {
    "titulo": "Régimen de Nicaragua acusa a De la Espriella de romper relaciones para no cumplir los fallos sobre límites marítimos",
    "extracto": "Nicaragua respondió a la ruptura de relaciones con Colombia sacando a relucir los fallos sobre el mar Caribe. Luego de que el presidente Abelardo de la Espriella anunció la…",
    "enlace": "https://www.elcolombiano.com/colombia/regimen-de-nicaragua-acusa-a-de-la-espriella-de-romper-relaciones-para-no-cumplir-los-fallos-sobre-limites-maritimos-NJ44903907",
@@ -653,26 +723,6 @@
    "fecha": "2026-12-16T13:12:43Z"
   },
   {
-   "titulo": "Tadej Pogacar reaparece y pone a temblar al lote: primer aviso para 2027, rompe impresionante récord de ascensión",
-   "extracto": "El corredor esloveno prepara su asalto para la próxima temporada.",
-   "enlace": "https://www.eltiempo.com/deportes/ciclismo/tadej-pogacar-reaparece-y-pone-a-temblar-al-lote-primer-aviso-para-2027-rompe-impresionante-record-de-ascension-3609795",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/07/19/6a5cec7d8de92.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-16T16:56:21Z"
-  },
-  {
-   "titulo": "David González analizó la ventaja de América ante Once Caldas y explicó qué espera de la final de vuelta de la Copa BetPlay",
-   "extracto": "El entrenador valoró el resultado en el Pascual Guerrero y dejó claro que su equipo no piensa conformarse con la ventaja.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/david-gonzalez-analizo-la-ventaja-de-america-ante-once-caldas-y-explico-que-espera-de-la-final-de-vuelta-de-la-copa-betplay-3609789",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/02/18/69968bd657d39.r_d.904-594-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-16T16:25:20Z"
-  },
-  {
    "titulo": "¿Quién es alias Galindo, el hombre que habría manejado el dron con el que intentaron atentar contra De la Espriella?",
    "extracto": "Alias Galindo estuvo poco más de dos horas inspeccionando el lugar desde donde habría despegado el dron con el que intentaron atentar contra el presidente Abelardo de la…",
    "enlace": "https://www.elcolombiano.com/colombia/quien-es-alias-galindo-el-hombre-que-habria-manejado-el-dron-con-el-que-intentaron-atentar-contra-de-la-espriella-NJ44902395",
@@ -691,16 +741,6 @@
    "categoria": "cultura",
    "etiqueta": "Cultura",
    "fecha": "2026-12-16T15:32:33Z"
-  },
-  {
-   "titulo": "Max Verstappen recibe una devastadora noticia: confirman que su mano derecha se va de Red Bull y llegará a McLaren",
-   "extracto": "El piloto neerlandés no se ha pronunciado sobre el tema.",
-   "enlace": "https://www.eltiempo.com/deportes/automovilismo/max-verstappen-recibe-una-devastadora-noticia-confirman-que-su-mano-derecha-se-va-de-red-bull-y-llegara-a-mclaren-3609752",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/06/6b1580d55fb62.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-16T15:17:17Z"
   },
   {
    "titulo": "Avengers: Doomsday llega a Colombia como la peor película de los Vengadores según Rotten Tomatoes",
@@ -1203,16 +1243,6 @@
    "fecha": "2026-12-15T15:11:26Z"
   },
   {
-   "titulo": "Atención: De la Espriella anuncia que Colombia rompe relaciones diplomáticas con Cuba y Nicaragua: “va contra los tiranos”",
-   "extracto": "El presidente Abelardo De La Espriella anunció que Colombia pondrá fin por completo a sus relaciones diplomáticas con Cuba y Nicaragua y ordenó la salida del personal diplomático…",
-   "enlace": "https://www.elcolombiano.com/colombia/de-la-espriella-rompe-relaciones-con-las-dictaduras-de-cuba-y-nicaragua-OK44829513",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/CYYD/55661251185-a0bde3028d-5k1_52383244_20261215094727.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-15T14:46:54Z"
-  },
-  {
    "titulo": "Paola Holguín cuestiona requerimientos de la JEP y acusa “persecución frente a los ministros”",
    "extracto": "La ministra de Cultura, Paola Holguín, respondió a un requerimiento que hizo la Jurisdicción Especial para la Paz (JEP) quien le dio un plazo de 24 horas a la funcionaria para…",
    "enlace": "https://www.elcolombiano.com/colombia/paola-holguin-cuestiona-jep-madres-buscadoras-ministros-JL44838450",
@@ -1313,26 +1343,6 @@
    "fecha": "2026-12-15T02:50:23Z"
   },
   {
-   "titulo": "Tiroteo en el barrio Rosalpi de Bello, Antioquia, dejó un muerto; esto se sabe",
-   "extracto": "Un tiroteo se presentó en la noche de este lunes 14 de diciembre en el norte del Aburrá y dejó una persona muerta. Según trascendió, un hombre habría intentado robarle el celular…",
-   "enlace": "https://www.elcolombiano.com/antioquia/tiroteo-barrio-rosalpi-bello-antioquia-muerte-asaltante-PL44832296",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/533x300/0c0/0d0/center/11101/IOLL/rosalpi_52382310_20261214211429.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "antioquia",
-   "etiqueta": "Antioquia",
-   "fecha": "2026-12-15T02:24:22Z"
-  },
-  {
-   "titulo": "Incautan pistolas y 562 proveedores en Turbo, Antioquia, que irían para la seguridad de ‘Chiquito Malo’",
-   "extracto": "La Operación Agamenón, sigue causando golpes contra las estructuras del Clan del Golfo que delinquen en Antioquia. Recientemente las autoridades del Urabá comentaron la captura de…",
-   "enlace": "https://www.elcolombiano.com/antioquia/cayo-enlace-de-clan-del-golfo-con-armas-para-chiquito-malo-turbo-antioquia-JK44828634",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/PHLA/jader_52382007_20261214200431.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "antioquia",
-   "etiqueta": "Antioquia",
-   "fecha": "2026-12-15T01:16:00Z"
-  },
-  {
    "titulo": "Con casi un siglo de edad, David Manzur sigue con los pinceles frente al caballete",
    "extracto": "Este lunes 14 de diciembre, el maestro David Manzur cumplió 97 años en su casa estudio de Barichara, Santander, el pueblo donde vive desde hace unos 15 años y donde sigue…",
    "enlace": "https://www.elcolombiano.com/cultura/artista-david-manzur-cumple-97-anos-BL44837677",
@@ -1361,56 +1371,6 @@
    "categoria": "cultura",
    "etiqueta": "Cultura",
    "fecha": "2026-12-15T11:48:39Z"
-  },
-  {
-   "titulo": "Sindicato de Cancillería denuncia falta de personal en consulados y embajadas: estos son los más afectados",
-   "extracto": "La Unión de Funcionarios de Carrera Diplomática y Consular (Unidiplo) denunció que en varias embajadas y consulados de Colombia se está presentando una falta de personal para…",
-   "enlace": "https://www.elcolombiano.com/colombia/sindicato-cancilleria-denuncia-falta-personal-embajadas-consulados-IK44829818",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/BTUO/denuncia-cancilleria-falta-personal_52382122_20261214211358.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-15T02:19:55Z"
-  },
-  {
-   "titulo": "Abogado de la familia de Miguel Uribe pide declarar su asesinato como crimen de lesa humanidad",
-   "extracto": "Víctor Mosquera, abogado de la familia de Miguel Uribe Turbay, pidió este lunes 14 de diciembre que el asesinato del senador sea declarado crimen de lesa humanidad. La solicitud…",
-   "enlace": "https://www.elcolombiano.com/colombia/abogado-familia-miguel-uribe-asesinato-crimen-lesa-humanidad-magnicidio-AL44830088",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/QRLT/abogado-de-la-familia-de-miguel-urib_52382128_20261214205043.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-15T02:04:37Z"
-  },
-  {
-   "titulo": "Extradición a Estados Unidos por atentado contra De la Espriella: así ayudó al FBI a rastrear a los señalados",
-   "extracto": "Cuatro presuntos terroristas serán extraditados a EE.UU. UU. por su supuesta participación en el fallido atentado con un dron al presidente Abelardo de la Espriella en Nariño, el…",
-   "enlace": "https://www.elcolombiano.com/colombia/asi-ayudo-el-fbi-a-rastrear-a-lossenalados-atentado-de-la-espriella-AL44831537",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/435x300/0c0/0d0/center/11101/NBQS/milimg-30702-28193183-52375240-20261_52382270_20261214205655.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-15T02:02:47Z"
-  },
-  {
-   "titulo": "Una falla de batería habría salvado a De la Espriella de atentado en Pasto: lo que revelan los 4.100 archivos del plan terrorista",
-   "extracto": "Una batería a la que se le acabó la pila habría impedido que el dron utilizado en el atentado del pasado 9 de diciembre en Pasto llegara hasta su objetivo: el presidente de la…",
-   "enlace": "https://www.elcolombiano.com/colombia/atentado-pasto-de-la-espriella-bateria-dron-archivos-capturados-HK44828285",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/533x300/0c0/0d0/center/11101/DFPH/tamanos-el-colombiano-2026-12-14t2_52381951_20261214203433.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-15T01:48:40Z"
-  },
-  {
-   "titulo": "Gobernación del Cauca ofreció $100 millones de recompensa para esclarecer masacre de 14 jóvenes en Padilla, Cauca",
-   "extracto": "Hasta 100 millones de pesos ofreció el Gobierno Departamental del Cauca este lunes 14 de diciembre por información que permita identificar a los responsables de la masacre…",
-   "enlace": "https://www.elcolombiano.com/colombia/gobernacion-cauca-ofrece-100-millones-recompensa-esclarecer-masacre-14-jovenes-padilla-cauca-KK44826826",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/RACD/foto-gobernacion-del-cauca-ofrecio_52381846_20261214194517.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-15T01:23:54Z"
   },
   {
    "titulo": "Marcos, el mito zapatista: documental en Netflix reconstruye la historia del hombre detrás de la capucha",
