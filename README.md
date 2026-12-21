@@ -249,9 +249,9 @@ plazos legales de respuesta.
 - Señal en vivo (mismo stream).
 - Enlace a Radio Garden.
 - «¡Pide tu canción!» → WhatsApp `573246420773` con el mismo mensaje.
-- Formulario de contacto: **mismo `action`** (`imemail/imEmailForm.php`) y **mismos `name`**
+- Formulario de contacto: **mismo `action`** (`/imemail/imEmailForm.php`, en ruta absoluta) y **mismos `name`**
   (`imObjectForm_13_1/2/3` + `imSpProt`), para que el envío siga funcionando igual.
-- Formulario de pauta: **mismo `action`** (`imemail/imEmailForm_eqicq8xk.php`) y mismos `name`
+- Formulario de pauta: **mismo `action`** (`/imemail/imEmailForm_eqicq8xk.php`, en ruta absoluta) y mismos `name`
   (`imObjectForm_35_1/2` + `imSpProt`).
 - Los 4 enlaces a redes sociales.
 - Botón «volver arriba».
@@ -320,18 +320,44 @@ páginas y todos los visitantes reciben la versión nueva sin tener que vaciar l
 
 ---
 
-## 7. Segunda etapa — paso a producción
+## 7. Paso a producción — hecho
 
-**No ejecutada.** Pendiente de tu aprobación explícita. Cuando la des, el plan sería:
+**Ejecutado el 7 de noviembre de 2026.** El sitio está en vivo en
+`https://lluvia954.com`. El detalle operativo está en [DESPLIEGUE.md](DESPLIEGUE.md);
+aquí queda el resumen.
 
-1. Copia de seguridad completa del sitio actual (archivos + `imemail/`).
-2. Publicar la preview en una subcarpeta o subdominio de pruebas (`/nuevo` o `beta.lluvia954.com`).
-3. Verificar allí el envío real de los dos formularios PHP y el stream sobre HTTPS.
-4. Comprobar `api/noticias.php` en el servidor: que exista `api/cache/` con permiso de
-   escritura (755) y que el hosting permita salida HTTP hacia los medios. Si la carpeta no
-   fuera escribible funciona igual, pero consultaría los RSS en cada visita.
-5. Revisión legal de `privacidad.html` y decisión sobre analítica.
-6. Definir redirecciones 301: `index.php` → `/`, `acerca-de.html` → `nosotros.html`.
-7. Mantener las URLs `contacto.html` y `acerca-de.html` o redirigirlas, para no perder SEO.
-8. Publicar en raíz, conservando `imemail/`, `favicon.ico` y la carpeta `images/`.
-9. Revisar Search Console y comprobar que no queden 404.
+| | |
+|---|---|
+| Respaldo previo | `/home/lluvia/respaldo-sitio-2026-11-07.zip`, fuera de `public_html` |
+| Interruptor | `index.php` renombrado a `index.php.anterior` |
+| Vuelta atrás | Renombrarlo de vuelta; las redirecciones llevan una condición y se apagan solas |
+| Sitio anterior | Intacto en `home.html`, `acerca-de.html`, `style/`, `res/`, `pcss/`, `pluginAppObj/` |
+
+Verificado en producción: las siete páginas en `200`, sin imágenes rotas ni errores de
+consola, sin desbordamiento horizontal a 375 px, `api/noticias.php` sirviendo JSON con
+caché de 20 minutos, y los 27 archivos que el ZIP había dejado en `0666` corregidos a
+`0644`.
+
+### Después del despliegue
+
+- **Cupos de Antioquia** en el orden de noticias: al menos 4 entre las 8 primeras y 8
+  entre las 20. Antes aparecían 2 de 40. Ver `api/noticias.php` y
+  `tools/verificar_legales.py` para el patrón de verificación.
+- **Páginas legales al diseño base**: `politica-de-tratamiento-de-datos.html` y
+  `aviso-privacidad.html` salieron del WebSite X5. El texto se verificó línea a línea
+  contra el original con `tools/verificar_legales.py`.
+- **`terminos-y-condiciones.html` retirada** el 21-12-2026: era una plantilla vacía.
+  Redirige 301 a la portada; el archivo está en la papelera de cPanel.
+- **Teléfono**: se retiró el `314 445 30 64`, que ya no opera. Solo queda el
+  `324 642 07 73`.
+
+### Lo único que queda por comprobar
+
+Enviar una prueba real por cada formulario. El reproductor ya se verificó: suena.
+
+### Pendiente de CORPOCYNTHIA, no técnico
+
+- Horarios de la parrilla: las tarjetas no muestran horas porque nunca se inventaron.
+- Si redactan el texto de términos y condiciones, se monta la página con el diseño base.
+- Decisión sobre analítica. El enganche de consentimiento ya está construido.
+- Confirmar si los fijos `(604) 416 36 75` y `(604) 416 36 65` siguen operativos.
