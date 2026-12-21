@@ -116,17 +116,38 @@ desde el administrador de archivos.
 
 ### Redirecciones
 
-Para no perder el posicionamiento, añade esto al `.htaccess` de `public_html`.
-Las URLs viejas están indexadas en Google y deben llevar a las nuevas:
+Las URLs viejas están indexadas en Google y deben llevar a las nuevas. Esto es
+lo que hay en el `.htaccess` de `public_html` a 21 de diciembre de 2026 (el
+archivo no está en el repositorio: vive solo en el servidor):
 
 ```apache
-# Redirecciones del rediseño 2026
-Redirect 301 /home.html       /
-Redirect 301 /index.php       /
-Redirect 301 /acerca-de.html  /nosotros.html
+RewriteOptions inherit
+
+# --- Rediseño 2026: redirecciones de las URL antiguas ---
+# Solo actúan mientras index.php está renombrado. Si se restaura
+# (vuelta atrás al sitio anterior), dejan de aplicarse solas.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{DOCUMENT_ROOT}/index.php !-f
+  RewriteRule ^(home\.html|index\.php)$ / [R=301,L]
+  RewriteCond %{DOCUMENT_ROOT}/index.php !-f
+  RewriteRule ^acerca-de\.html$ /nosotros.html [R=301,L]
+</IfModule>
+
+# terminos-y-condiciones.html se retiró el 21-12-2026: era una plantilla
+# vacía, sin una línea de términos. Se redirige para no dejar un 404 a
+# quien llegue desde un resultado antiguo de Google.
+Redirect 301 /terminos-y-condiciones.html /
 ```
 
+La condición `%{DOCUMENT_ROOT}/index.php !-f` es lo que permite que la vuelta
+atrás sea un solo paso: al restaurar `index.php` las redirecciones se apagan
+solas y no dejan un bucle.
+
 `contacto.html` conserva el mismo nombre, así que no necesita redirección.
+
+El archivo retirado está en la papelera de cPanel, recuperable desde
+**Administrador de archivos → Ver la papelera**.
 
 ---
 
