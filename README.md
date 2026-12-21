@@ -351,9 +351,20 @@ caché de 20 minutos, y los 27 archivos que el ZIP había dejado en `0666` corre
 - **Teléfono**: se retiró el `314 445 30 64`, que ya no opera. Solo queda el
   `324 642 07 73`.
 
-### Lo único que queda por comprobar
+### Verificación cerrada
 
-Enviar una prueba real por cada formulario. El reproductor ya se verificó: suena.
+No queda nada técnico pendiente. Comprobado en producción:
+
+| | |
+|---|---|
+| Las 7 páginas | `200`, sin imágenes rotas ni errores de consola |
+| Reproductor | Suena (verificado por David) |
+| Formulario de contacto | Enviado y recibido en el correo |
+| Formulario de pauta | Enviado y recibido en el correo |
+| `api/noticias.php` | JSON, caché de 20 min, cupos de Antioquia cumpliéndose |
+| Móvil (375 px) | Sin desbordamiento horizontal |
+| Permisos | Archivos `0644`, carpetas `0755` |
+| Redirecciones | `home.html`, `index.php`, `acerca-de.html`, `terminos-y-condiciones.html` |
 
 ### Pendiente de CORPOCYNTHIA, no técnico
 
