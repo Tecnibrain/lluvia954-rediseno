@@ -1,7 +1,17 @@
 {
- "actualizado": "2026-12-25T22:50:01.598329Z",
- "total": 80,
+ "actualizado": "2026-12-26T05:48:02.552209Z",
+ "total": 73,
  "noticias": [
+  {
+   "titulo": "El trabajo de cuidar y emprender: las historias de Rosa y Margín",
+   "extracto": "La Corporación Mundial de la Mujer Colombia conecta sus talleres con grandes empresas. Ese trabajo les ha permitido abrir oportunidades para otras.",
+   "enlace": "https://www.eltiempo.com/colombia/el-trabajo-de-cuidar-y-emprender-las-historias-de-rosa-y-margin-3611956",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/03/08/65eb49b1d0865.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-26T05:24:04Z"
+  },
   {
    "titulo": "Metro de Medellín terminará contrato a funcionarios que participaron en actividades sindicales",
    "extracto": "A través de un comunicado publicado en sus cuentas de redes sociales, el pasado 24 de diciembre, el Metro de Medellín anunció que tomará acciones legales contra varios servidores…",
@@ -13,6 +23,26 @@
    "fecha": "2026-12-25T20:32:00Z"
   },
   {
+   "titulo": "Temblor en Colombia hoy, 25 de diciembre: estos fueron los sismos registrados durante Navidad y sus magnitudes",
+   "extracto": "Santander concentró varios movimientos telúricos, mientras que Huila y Meta también reportaron actividad sísmica durante la jornada.",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-en-colombia-hoy-25-de-diciembre-estos-fueron-los-sismos-registrados-durante-navidad-y-sus-magnitudes-3611960",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/25/6b2f3e4fe3aa3.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-26T04:22:32Z"
+  },
+  {
+   "titulo": "Clamor en el norte del Cauca por Abel Carabalí, quien lleva 13 días secuestrado: organizaciones y comunidades exigen su liberación",
+   "extracto": "Comunidades afrodescendientes adelantan plantones en el norte del Cauca y ONG internacionales alertan sobre la violencia contra jóvenes en la región.",
+   "enlace": "https://www.eltiempo.com/colombia/cali/clamor-en-el-norte-del-cauca-por-abel-carabali-quien-lleva-13-dias-secuestrado-organizaciones-y-comunidades-exigen-su-liberacion-3611906",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/25/6b2eb088e0b94.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-26T02:56:35Z"
+  },
+  {
    "titulo": "Antioquia llegó a 77 lesionados por pólvora en Navidad: Medellín suma 23 casos y unidades de quemados están al 95%",
    "extracto": "Las celebraciones de Navidad dejaron nuevos casos de personas lesionadas por pólvora en Antioquia. Entre las 8:00 de la mañana del 24 de diciembre y la misma hora de este jueves…",
    "enlace": "https://www.elcolombiano.com/antioquia/quemados-polvora-antioquia-medellin-navidad-JF45260999",
@@ -21,6 +51,16 @@
    "categoria": "antioquia",
    "etiqueta": "Antioquia",
    "fecha": "2026-12-25T17:48:57Z"
+  },
+  {
+   "titulo": "Extinguen por completo el incendio forestal en Sopó, confirmó el gobernador de Cundinamarca Jorge Emilio Rey",
+   "extracto": "En el operativo participaron 95 personas y se descargaron 3.850 galones de agua desde un helicóptero para frenar las llamas.",
+   "enlace": "https://www.eltiempo.com/colombia/extinguen-por-completo-el-incendio-forestal-en-sopo-confirmo-el-gobernador-jorge-emilio-rey-3611947",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/25/6b2f12b242b6c.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-26T01:13:25Z"
   },
   {
    "titulo": "Le aguaron la Navidad a Los Chatas y al combo de Barrio Antioquia",
@@ -43,6 +83,16 @@
    "fecha": "2026-12-25T16:54:32Z"
   },
   {
+   "titulo": "Diez municipios de Colombia superaron los 36 °C en Navidad: Bolívar registró la temperatura más alta del país",
+   "extracto": "El Guamo alcanzó los 38,7 °C, según el reporte preliminar del Ideam con corte a las 2:00 de la tarde.",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/diez-municipios-de-colombia-superaron-los-36-c-en-navidad-bolivar-registro-la-temperatura-mas-alta-del-pais-3611948",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/09/6aa174f3c0e16.r_d.600-267-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-26T00:52:22Z"
+  },
+  {
    "titulo": "Navidad en el Valle de Aburrá: dos muertos, siete capturados y 20.700 llamadas a la Policía",
    "extracto": "La celebración de Navidad terminó con dos personas muertas en hechos violentos ocurridos en Medellín e Itagüí. Los casos se registraron durante la madrugada de este jueves 25 de…",
    "enlace": "https://www.elcolombiano.com/antioquia/navidad-valle-de-aburra-dos-muertos-siete-capturados-PG45259600",
@@ -51,6 +101,16 @@
    "categoria": "antioquia",
    "etiqueta": "Antioquia",
    "fecha": "2026-12-25T16:26:13Z"
+  },
+  {
+   "titulo": "David Manzur, en su propia voz: el último relato del pintor sobre sus recuerdos",
+   "extracto": "El artista caldense, último de la generación de Botero y Obregón, murió a los 97 años. Recordó la guerra, su paso por Nueva York y sus inicios.",
+   "enlace": "https://www.eltiempo.com/cultura/arte-y-teatro/david-manzur-en-su-propia-voz-el-ultimo-relato-del-pintor-sobre-sus-recuerdos-3611922",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2022/07/22/62db094bebe90.r_d.1952-1351-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-26T02:49:13Z"
   },
   {
    "titulo": "Disminuyeron un 22% los homicidios en Colombia durante Nochebuena",
@@ -73,6 +133,16 @@
    "fecha": "2026-12-25T21:42:36Z"
   },
   {
+   "titulo": "Matías Orozco, en vilo por el permiso de Brighton y Castellón para el Sudamericano Sub-20",
+   "extracto": "La Federación Colombiana de Fútbol negocia la cesión del volante barranquillero, clave en la Segunda División de España, para ser convocado.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/matias-orozco-en-vilo-por-el-permiso-de-brighton-y-castellon-para-el-sudamericano-sub-3611949",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b109ae8f37a7.r_d.778-675-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-26T00:37:39Z"
+  },
+  {
    "titulo": "¡Atención! Banco Caja Social y Colmena Seguros reportaron un ciberataque",
    "extracto": "El pasado 22 de diciembre fue detectado un acceso no autorizado a bases de información de la Fundación Grupo Social. El incidente de ciberseguridad, que comprometió registros que…",
    "enlace": "https://www.elcolombiano.com/colombia/ciberataque-banco-caja-social-la-colmenta-seguros-afectados-GF45263063",
@@ -91,6 +161,26 @@
    "categoria": "colombia",
    "etiqueta": "Colombia",
    "fecha": "2026-12-25T19:51:27Z"
+  },
+  {
+   "titulo": "Christian González, el arma clave de Patriotas de Nueva Inglaterra para conseguir el cupo en los playoffs de la NFL",
+   "extracto": "Su equipo busca asegurar su clasificación con un triunfo este domingo, contra los Jets.",
+   "enlace": "https://www.eltiempo.com/deportes/otros-deportes/christian-gonzalez-el-arma-clave-de-patriotas-de-nueva-inglaterra-para-conseguir-el-cupo-en-los-playoffs-de-la-nfl-3611943",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/02/08/698930e87816b.r_d.509-408-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-25T23:41:39Z"
+  },
+  {
+   "titulo": "Alias W, cabecilla del Clan del Golfo, habría escapado tras un operativo militar en Antioquia",
+   "extracto": "Una operación militar contra el Clan del Golfo se registró en las últimas horas en zona rural de Ituango, en el Norte de Antioquia, cuando tropas del batallón de Infantería…",
+   "enlace": "https://www.elcolombiano.com/antioquia/operativo-militar-ituango-clan-del-golfo-alias-w-LG45250568",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/451x300/0c0/0d0/center/11101/MJEE/operativomilitaraliaswclandelgolfoituango_52458576_20261224103239.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "antioquia",
+   "etiqueta": "Antioquia",
+   "fecha": "2026-12-24T15:42:30Z"
   },
   {
    "titulo": "Se posesionó el nuevo comandante de la División de Asalto Aéreo; este es el perfil del general Eduardo Arias",
@@ -123,6 +213,16 @@
    "fecha": "2026-12-25T22:42:17Z"
   },
   {
+   "titulo": "Las películas de Clint Eastwood que hay que ver para conocer su legado en el cine",
+   "extracto": "Probablemente la noticia de la muerte de un artista —pongamos el caso de Clint Eastwood— desata la curiosidad de la gente por sus aventuras amorosas, por las anécdotas que…",
+   "enlace": "https://www.elcolombiano.com/cultura/peliculas-de-clint-eastwood-CF45264633",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/420x300/0c0/0d0/center/11101/DCGC/7pya535kgrbuvfc4sgd5rrhz64_52462614_20261225171156.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-25T22:37:17Z"
+  },
+  {
    "titulo": "Así golpeó la violencia a la Navidad en el Caribe: cinco personas asesinadas durante Nochebuena en Barranquilla, Santa Marta y Cartagena",
    "extracto": "Así se comportó la violencia en la Navidad del Caribe: cinco personas asesinadas durante Nochebuena en Barranquilla, Santa Marta y Cartagena",
    "enlace": "https://www.eltiempo.com/colombia/barranquilla/asi-golpeo-la-violencia-a-la-navidad-en-el-caribe-cinco-personas-asesinadas-durante-nochebuena-en-barranquilla-santa-marta-y-cartagena-3611907",
@@ -131,16 +231,6 @@
    "categoria": "colombia",
    "etiqueta": "Colombia",
    "fecha": "2026-12-25T18:30:00Z"
-  },
-  {
-   "titulo": "Clamor en el norte del Cauca por Abel Carabalí, quien lleva 13 días secuestrado: organizaciones y comunidades exigen su liberación",
-   "extracto": "Comunidades afrodescendientes adelantan plantones en el norte del Cauca y ONG internacionales alertan sobre la violencia contra jóvenes en la región.",
-   "enlace": "https://www.eltiempo.com/colombia/cali/clamor-en-el-norte-del-cauca-por-abel-carabali-quien-lleva-13-dias-secuestrado-organizaciones-y-comunidades-exigen-su-liberacion-3611906",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/25/6b2eb088e0b94.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-25T18:25:35Z"
   },
   {
    "titulo": "Incendio forestal en Sopó está controlado, pero se mantiene alerta por altas temperaturas",
@@ -173,36 +263,6 @@
    "fecha": "2026-12-25T17:20:00Z"
   },
   {
-   "titulo": "Alias W, cabecilla del Clan del Golfo, habría escapado tras un operativo militar en Antioquia",
-   "extracto": "Una operación militar contra el Clan del Golfo se registró en las últimas horas en zona rural de Ituango, en el Norte de Antioquia, cuando tropas del batallón de Infantería…",
-   "enlace": "https://www.elcolombiano.com/antioquia/operativo-militar-ituango-clan-del-golfo-alias-w-LG45250568",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/451x300/0c0/0d0/center/11101/MJEE/operativomilitaraliaswclandelgolfoituango_52458576_20261224103239.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "antioquia",
-   "etiqueta": "Antioquia",
-   "fecha": "2026-12-24T15:42:30Z"
-  },
-  {
-   "titulo": "¿Quiere ayudar en Navidad? Cuatro causas para que se sume en Medellín",
-   "extracto": "Navidad es un tiempo milagroso, pareciera que muchos hogares se transformaran con el último mes del año. Hay abundancia y alegría en las casas y en las calles. Todo parece más…",
-   "enlace": "https://www.elcolombiano.com/antioquia/iniciativas-para-ayudar-personas-de-medellin-en-navidad-NA45233970",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/WIKA/viejo-favor-2_52457398_20261223183048.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "antioquia",
-   "etiqueta": "Antioquia",
-   "fecha": "2026-12-24T00:07:46Z"
-  },
-  {
-   "titulo": "23.000 niños han recibido regalos gracias a esta iniciativa navideña que nació hace 11 años en Medellín",
-   "extracto": "Durante buena parte del año, Jorge Alberto Carmona Vélez dedica sus días a recorrer cárceles, atender situaciones relacionadas con los derechos de las personas privadas de la…",
-   "enlace": "https://www.elcolombiano.com/antioquia/regalos-navidad-iniciativa-medellin-MA45236857",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/437x300/0c0/0d0/center/11101/DNMD/obraaa-2_52457549_20261223185436.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "antioquia",
-   "etiqueta": "Antioquia",
-   "fecha": "2026-12-23T23:58:27Z"
-  },
-  {
    "titulo": "La amarga Navidad del Manchester United: llega al 'Boxing Day' como colero del torneo por primera vez en 90 años",
    "extracto": "El mercado de fichajes de verano será clave para enderezar a un club que intenta evitar el descenso, algo que no vive desde 1974.",
    "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/la-amarga-navidad-del-manchester-united-llega-al-boxing-day-como-colero-del-torneo-por-primera-vez-en-90-anos-3611924",
@@ -221,56 +281,6 @@
    "categoria": "colombia",
    "etiqueta": "Colombia",
    "fecha": "2026-12-25T17:17:06Z"
-  },
-  {
-   "titulo": "Vinícius, con un pie afuera del Real Madrid: el equipo abre la puerta para una cesión",
-   "extracto": "El Arsenal es el que ha mostrado interés.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/vinicius-con-un-pie-afuera-del-real-madrid-el-equipo-abre-la-puerta-para-una-cesion-3611872",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/10/22/6ad9f77924fc0.r_d.1851-623-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-25T20:54:12Z"
-  },
-  {
-   "titulo": "Noche de Navidad en Medellín y el Valle de Aburrá: dos homicidios por intolerancia y más de 11.000 riñas atendidas",
-   "extracto": "La Policía desplegó más de 900 uniformados en la subregión, logrando 7 capturas y el decomiso de 100 armas cortopunzantes durante las festividades.",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/noche-de-navidad-en-medellin-y-el-valle-de-aburra-dos-homicidios-por-intolerancia-y-mas-de-11-000-rinas-atendidas-3611899",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2e9d9772ff1.r_d.800-533-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-25T16:50:36Z"
-  },
-  {
-   "titulo": "‘Que no haya elecciones en 2027’: alcalde de Cartagena Dumek Turbay propone ampliar periodos de alcaldes y gobernadores hasta 2030",
-   "extracto": "El mandatario planteó unificar las elecciones presidenciales y territoriales mediante una reforma constitucional.",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/que-no-haya-elecciones-en-2027-alcalde-de-cartagena-dumek-turbay-propone-ampliar-periodos-de-alcaldes-y-gobernadores-hasta-3611902",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/03/14/67d44f079ef73.r_d.1574-925-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-25T16:01:00Z"
-  },
-  {
-   "titulo": "La Costa Pacífica de Nariño está en alerta ante el aumento de las mareas: en Tumaco, operadores turísticos se preparan para enfrentar el fenómeno",
-   "extracto": "Las autoridades informaron que ya fue convocado un Comité de Seguridad Turística para adoptar medidas de protección.",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/la-costa-pacifica-de-narino-esta-en-alerta-ante-el-aumento-de-las-mareas-en-tumaco-operadores-turisticos-se-preparan-para-enfrentar-el-fenomeno-3611889",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/25/6b2e8c6bb4d8e.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-25T15:45:29Z"
-  },
-  {
-   "titulo": "Las sombras y controversias de Eduardo Dávila, el empresario de Santa Marta que dirigió al Unión Magdalena entre condenas, polémicas y descensos",
-   "extracto": "Teniendo el control del equipo samario, también atravesaba condenas judiciales, presuntos nexos paramilitares y controversias deportivas.",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/las-sombras-y-controversias-de-eduardo-davila-el-empresario-de-santa-marta-que-dirigio-al-union-magdalena-entre-condenas-polemicas-y-descensos-3611887",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/05/02/68156f06e9a2e.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-25T15:35:00Z"
   },
   {
    "titulo": "Aryna Sabalenka saca lo mejor de su tenis y acaba con Naomi Osaka: el Abierto de Australia la espera con todo",
@@ -381,16 +391,6 @@
    "categoria": "cultura",
    "etiqueta": "Cultura",
    "fecha": "2026-12-25T11:52:00Z"
-  },
-  {
-   "titulo": "Murió Eduardo Dávila Armenta, máximo accionista del Unión Magdalena",
-   "extracto": "El polémico empresario, condenado por ordenar el asesinato de su esposa, falleció en la noche del 24 de diciembre en Santa Marta, a los 76 años.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/murio-eduardo-davila-armenta-maximo-accionista-del-union-magdalena-3611862",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/05/02/68156f06e9a2e.r_d.435-223-1.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-25T04:21:24Z"
   },
   {
    "titulo": "79 colombianos que fueron estafados en Brasil lograron regresar a Colombia para Navidad",
@@ -553,16 +553,6 @@
    "fecha": "2026-12-24T18:13:57Z"
   },
   {
-   "titulo": "Rito de quemar ajo en Navidad: ¿qué significa y qué beneficios le atribuye el Feng Shui?",
-   "extracto": "Sahumar con esta hortaliza busca alejar envidias y energías densas en Nochebuena; conozca cómo realizar el ritual paso a paso y sus ingredientes.",
-   "enlace": "https://www.eltiempo.com/cultura/gente/rito-de-quemar-ajo-en-navidad-que-significa-y-que-beneficios-le-atribuye-el-feng-shui-3611803",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d5ce534f0e.png",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-24T18:09:43Z"
-  },
-  {
    "titulo": "Murió David Manzur a los 97 años, el referente colombiano de la pintura y el grabado",
    "extracto": "A sus 97 años, el artista caldense David Manzur falleció en Barichara, Santander, lugar donde residía desde hace 15 años y desde donde se dedicó a pintar su últimas obras. Así lo…",
    "enlace": "https://www.elcolombiano.com/cultura/muere-david-manzur-pintor-colombiano-PH45249622",
@@ -593,36 +583,6 @@
    "fecha": "2026-12-24T10:00:00Z"
   },
   {
-   "titulo": "Multas de tránsito para pagar primas: Contraloría destapa presunto desvío de $3.176 millones en Fedemunicipios",
-   "extracto": "La Contraloría General de la República detectó este miércoles 23 de diciembre presuntas irregularidades en la administración de los recursos provenientes de las multas de…",
-   "enlace": "https://www.elcolombiano.com/colombia/contraloria-destapa-presunto-desvio-millones-fedemunicipios-multas-transito-para-pagar-primas-EA45239850",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/OQST/foto-contraloria-destapa-presunto-de_52457978_20261223211921.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-24T02:35:55Z"
-  },
-  {
-   "titulo": "Yahir Acuña salió de la clínica y permanecerá bajo custodia mientras avanza proceso judicial",
-   "extracto": "El alcalde de Sincelejo, Yahir Fernando Acuña Cardales, recibió el alta médica este miércoles 23 de diciembre, luego de permanecer hospitalizado en una clínica de la ciudad…",
-   "enlace": "https://www.elcolombiano.com/colombia/yahir-acuna-carcel-investigacion-FA45239491",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/457x300/0c0/0d0/center/11101/SDIA/image-2026-12-23t204940-554_52457924_20261223205022.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-24T01:59:03Z"
-  },
-  {
-   "titulo": "¿Qué pasó con la campaña de Iván Cepeda? Fiscalía imputó cargos a su exgerente y otras cuatro personas",
-   "extracto": "La Fiscalía General de la Nación imputó cargos este miércoles 23 de diciembre al exgerente de la campaña del entonces precandidato presidencial Iván Cepeda y a otras cuatro…",
-   "enlace": "https://www.elcolombiano.com/colombia/que-paso-campana-ivan-cepeda-fiscalia-imputo-cargos-LA45238740",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/433x300/0c0/0d0/center/11101/GSIC/image-2026-12-23t201607-157_52457829_20261223202521.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-24T01:58:20Z"
-  },
-  {
    "titulo": "Esta es la gente que metió el hombro para alegrarle la Navidad a los afectados por el terremoto",
    "extracto": "Con luces, música y oración pasan las navidades muchas familias en el país. Esta fecha nunca ha pasado desapercibida en Colombia y durante meses, personas en todo el territorio…",
    "enlace": "https://www.elcolombiano.com/colombia/esta-es-la-gente-que-metio-el-hombro-para-alegrarle-la-navidad-a-los-afectados-por-el-terremoto-HA45236427",
@@ -631,26 +591,6 @@
    "categoria": "colombia",
    "etiqueta": "Colombia",
    "fecha": "2026-12-24T01:42:33Z"
-  },
-  {
-   "titulo": "Centro Democrático y Pacto Histórico fueron los partidos que más proyectos radicaron en Cámara; ¿llegarán a ser ley?",
-   "extracto": "El Centro Democrático y el Pacto Histórico fueron las bancadas que más propuestas llevaron a la Cámara de Representantes en el arranque del nuevo cuatrienio. El primero radicó 140…",
-   "enlace": "https://www.elcolombiano.com/colombia/centro-democratico-y-pacto-historico-partidos-politicos-mas-proyectos-de-ley-radicaron-camara-de-representantes-HA45236735",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/IKMT/congreso-partidos-politicos-1_52457607_20261223192253.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-24T00:32:52Z"
-  },
-  {
-   "titulo": "Llegaron los aguinaldos: estos son los regalos navideños a los protagonistas del 2026",
-   "extracto": "Como cada año, EL COLOMBIANO les manda el traído del Niño Jesús a los personajes nacionales e internacionales que dieron de qué hablar en política, economía y deporte. Un…",
-   "enlace": "https://www.elcolombiano.com/colombia/llegaron-los-aguinaldos-estos-son-los-regalos-navidenos-a-los-protagonistas-del-2026-AA45233470",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/petro_52457200_20261223195832.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-23T22:45:07Z"
   },
   {
    "titulo": "En Navidad, los niños de Altavista compartieron con sus vecinos, los artistas",
@@ -711,16 +651,6 @@
    "categoria": "antioquia",
    "etiqueta": "Antioquia",
    "fecha": "2026-12-22T16:23:20Z"
-  },
-  {
-   "titulo": "Murió Clint Eastwood, gigante actor y director estadounidense de Hollywood, a los 96 años",
-   "extracto": "El mundo del cine se despidió este martes 22 de diciembre de 2026 de una de sus leyendas más indiscutibles. Clint Eastwood , actor, director, productor y compositor…",
-   "enlace": "https://www.elcolombiano.com/cultura/muere-clint-eastwood-actor-director-estadounidense-hollywood-96-anos-DI45189813",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/AEWO/foto-murio-clint-eastwood-gigante-a_52449095_20261222211140.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-23T02:33:43Z"
   },
   {
    "titulo": "En Santa Rita, Bello, un pesebre comunitario hace posible la Navidad de más de 500 niños",
