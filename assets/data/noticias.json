@@ -1,7 +1,17 @@
 {
- "actualizado": "2026-12-28T22:23:16.797955Z",
- "total": 93,
+ "actualizado": "2026-12-29T06:59:59.082711Z",
+ "total": 91,
  "noticias": [
+  {
+   "titulo": "María Patricia Giraldo, exalcaldesa de San Carlos, asume como gobernadora encargada de Antioquia",
+   "extracto": "María Patricia Giraldo Ramírez asumió como gobernadora encargada de Antioquia desde este lunes 28 de diciembre de 2026 , luego de ser designada por el mandatario departamental…",
+   "enlace": "https://www.elcolombiano.com/antioquia/maria-patricia-giraldo-gobernadora-encargada-antioquia-OD45318475",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/200x300/0c0/0d0/center/11101/UKTW/marta-patricia-giraldo_52478048_20261228155931.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "antioquia",
+   "etiqueta": "Antioquia",
+   "fecha": "2026-12-28T21:12:00Z"
+  },
   {
    "titulo": "Una zarigüeya y sus cuatro crías murieron quemadas por incendio forestal en Medellín",
    "extracto": "Los incendios forestales también matan. El Área Metropolitana del Valle de Aburrá (AMVA), autoridad ambiental de Medellín y sus municipios aledaños, lamentó la muerte de cinco…",
@@ -43,6 +53,26 @@
    "fecha": "2026-12-28T18:14:24Z"
   },
   {
+   "titulo": "EPM alerta por sequía histórica y riesgo de cortes en 2027 en Medellín: 'Nunca habíamos visto caudales tan bajitos'",
+   "extracto": "El déficit de lluvias de hasta 53 % y el aumento del consumo en diciembre ponen en jaque a los embalses Piedras Blancas, La Fe y Riogrande II.",
+   "enlace": "https://www.eltiempo.com/colombia/medellin/epm-alerta-por-sequia-historica-y-riesgo-de-cortes-en-2027-en-medellin-nunca-habiamos-visto-caudales-tan-bajitos-3612366",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32c24c7b9fc.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-29T01:37:18Z"
+  },
+  {
+   "titulo": "“Esos bandidos buscan nueva guarida”: De La Espriella alerta que jefes del ELN huirían de Cuba a Nicaragua",
+   "extracto": "El presidente Abelardo de la Espriella aseguró que cabecillas del ELN huirían de Cuba hacia Nicaragua en busca de un nuevo “santuario de impunidad”. Entre ellos mencionó a Nicolás…",
+   "enlace": "https://www.elcolombiano.com/colombia/cabecillas-del-eln-huyen-de-cuba-a-nicaragua-alerta-abelardo-MA45325449",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/LHNT/a-abelardo-de-la-espriella-ce_52481175_20261228202548.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-29T01:25:54Z"
+  },
+  {
    "titulo": "¡Ojo! Usan IA y firmas falsas para suplantar al secretario de Seguridad de Bello y pedir dinero",
    "extracto": "La Alcaldía de Bello alertó sobre un caso de suplantación de identidad en el que una persona estaría utilizando el nombre del secretario de Seguridad y Convivencia Ciudadana, Wber…",
    "enlace": "https://www.elcolombiano.com/antioquia/ia-firmas-falsas-fraude-secretario-de-seguridad-bello-KC45307973",
@@ -51,6 +81,66 @@
    "categoria": "antioquia",
    "etiqueta": "Antioquia",
    "fecha": "2026-12-28T17:24:52Z"
+  },
+  {
+   "titulo": "Ella era Ana Gabriela, la fallecida esposa de Julián Quiñones, futbolista colombiano nacionalizado en México: esto se sabe sobre su muerte",
+   "extracto": "La Federación Mexicana de Fútbol emitió un comunicado lamentando la trágica noticia de su fallecimiento.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/ella-es-ana-gabriela-amato-la-esposa-fallecida-de-julian-quinones-futbolista-colombiano-nacionalizado-en-mexico-esto-se-sabe-3612397",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32f205d6828.png",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-29T03:58:41Z"
+  },
+  {
+   "titulo": "De la Espriella ordenó investigar si drones usados por grupos criminales en Colombia son de origen cubano",
+   "extracto": "El presidente Abelardo de la Espriella solicitó a las autoridades colombianas investigar si los drones, o aeronaves no tripuladas, que usan los grupos al margen de la ley son de…",
+   "enlace": "https://www.elcolombiano.com/colombia/drones-origen-cuba-ataques-contra-colombia-investigacion-OA45321870",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/XAIB/presidente-abelardo_52479822_20261228180555.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-28T23:49:43Z"
+  },
+  {
+   "titulo": "Conmovedor video que compartió Ana Gabriela junto al futbolista colombiano Julián Quiñones días antes de su muerte: su último mensaje en redes",
+   "extracto": "La modelo era creadora de contenido con más de 400 mil seguidores en su cuenta de Instagram. Las últimas publicaciones.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/conmovedor-video-que-compartio-ana-gabriela-junto-al-futbolista-colombiano-julian-quinones-dias-antes-de-su-muerte-su-ultimo-mensaje-en-redes-3612426",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b33247e0e119.png",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-29T03:46:49Z"
+  },
+  {
+   "titulo": "Altos mandos de la Policía llegan a Barranquilla para enfrentar ola de homicidios: esta será la intervención contra las estructuras criminales",
+   "extracto": "La Policía concentrará capacidades de inteligencia e investigación criminal para identificar a quienes ordenan, financian y ejecutan los asesinatos.",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/altos-mandos-de-la-policia-llegan-a-barranquilla-para-enfrentar-ola-de-homicidios-esta-sera-la-intervencion-contra-las-estructuras-criminales-3612399",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32f496181a6.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-28T23:45:00Z"
+  },
+  {
+   "titulo": "‘El boicot en los ‘grand slam’ es difícil que suceda a pesar de las amenazas’: Fabiola Zuluaga",
+   "extracto": "La extenista colombiana habló de la rebelión de las estrellas, analizó la temporada del tenis y lo hecho por Emiliana Arango y Camila Osorio.",
+   "enlace": "https://www.eltiempo.com/deportes/tenis/el-boicot-en-los-grand-slam-es-dificil-que-suceda-a-pesar-de-las-amenazas-fabiola-zuluaga-3612425",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b33245ca54f6.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-29T03:32:58Z"
+  },
+  {
+   "titulo": "Murió Ana Gabriela, esposa de Julián Quiñones, futbolista colombiano nacionalizado en México: Federación Mexicana de Fútbol lamentó la noticia",
+   "extracto": "El delantero nació en Magüí Payán, Nariño, y juega para el país norteamericano, pues allí desarrolló la mayor parte de su carrera.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/murio-la-esposa-del-futbolista-julian-quinones-la-federacion-mexicana-de-futbol-y-su-equipo-al-qadsiah-de-arabia-saudita-lamentaron-la-noticia-3612392",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32e5a7b7e3a.png",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-29T03:28:48Z"
   },
   {
    "titulo": "Medellín tendría racionamiento de agua: afluentes están en estado crítico y el ahorro es mínimo, advierte EPM",
@@ -63,6 +153,26 @@
    "fecha": "2026-12-28T15:24:19Z"
   },
   {
+   "titulo": "El fútbol mundial reacciona en apoyo a Julián Quiñones tras la muerte de su esposa",
+   "extracto": "Cadena de mensajes de solidaridad y condolencias tras conocerse el fallecimiento de Ana Gabriela Amato.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/el-futbol-mundial-reacciona-en-apoyo-a-julian-quinones-tras-la-muerte-de-su-esposa-3612422",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b331e6a0771b.r_d.598-397-1.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-29T03:00:42Z"
+  },
+  {
+   "titulo": "Tragedia en el Atlántico: niña de apenas un año de edad murió por inmersión tras ser hallada dentro de un tanque con agua en Soledad",
+   "extracto": "De acuerdo con la información preliminar conocida, el hecho se registró en uno de los apartamentos del conjunto residencial Puerto Bongoe",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/tragedia-en-el-atlantico-nina-de-apenas-un-ano-de-edad-murio-por-inmersion-tras-ser-hallada-dentro-de-un-tanque-con-agua-en-soledad-3612394",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/08/26/68ae18273aa3d.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-28T23:00:33Z"
+  },
+  {
    "titulo": "Cerca de 200 casas nuevas: Hidroituango aporta $20.000 millones para damnificados del terremoto en el Eje Cafetero y el Valle",
    "extracto": "La Sociedad Hidroituango aportará $20.000 millones para la reconstrucción de viviendas rurales de familias afectadas por el terremoto del pasado 10 de agosto en el Eje Cafetero y…",
    "enlace": "https://www.elcolombiano.com/antioquia/hidroituango-dinero-construccion-para-casas-daminificados-terremoto-eje-cafetero-valle-EC45302464",
@@ -71,6 +181,36 @@
    "categoria": "antioquia",
    "etiqueta": "Antioquia",
    "fecha": "2026-12-28T14:54:27Z"
+  },
+  {
+   "titulo": "Operativo de la Policía saca casi una tonelada de pólvora de las calles en el suroccidente del país: sigue la alerta en el Valle por 78 quemados",
+   "extracto": "La Fuerza Pública aplicó 256 medidas correctivas en Valle, Cauca y Nariño para evitar más reportes de quemados durante el fin de año.",
+   "enlace": "https://www.eltiempo.com/colombia/cali/operativo-de-la-policia-saca-casi-una-tonelada-de-polvora-de-las-calles-en-el-suroccidente-del-pais-sigue-la-alerta-en-el-valle-por-63-quemados-3612374",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32d4c912c55.png",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-28T22:44:42Z"
+  },
+  {
+   "titulo": "Nicolas Flamel: el hombre real detrás de la leyenda de la piedra filosofal que inspiró a Harry Potter",
+   "extracto": "Una exposición en París revela documentos inéditos sobre el origen de una leyenda que perduró durante siglos.",
+   "enlace": "https://www.eltiempo.com/cultura/gente/nicolas-flamel-el-hombre-real-detras-de-la-leyenda-de-la-piedra-filosofal-que-inspiro-a-harry-potter-3612410",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b3316d325eee.png",
+   "fuente": "El Tiempo",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-29T02:30:05Z"
+  },
+  {
+   "titulo": "El corazón de la capital del Valle del Cauca, en la calle 25, revivió la historia de la ciudad en el Carnaval de Cali Viejo durante la Feria",
+   "extracto": "Con 41 comparsas, más de 2.200 artistas y acceso gratuito sin graderías, el desfile conmemoró 104 años de tradición.",
+   "enlace": "https://www.eltiempo.com/colombia/cali/el-corazon-de-la-capital-del-valle-del-cauca-en-la-calle-25-revivio-la-historia-de-la-ciudad-en-el-carnaval-de-cali-viejo-durante-la-feria-3612387",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32deaed2bde.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "colombia",
+   "etiqueta": "Colombia",
+   "fecha": "2026-12-28T22:26:23Z"
   },
   {
    "titulo": "Cayó presunto feminicida en Belén: cámaras habrían grabado el traslado del cuerpo de la víctima en un costal",
@@ -93,16 +233,6 @@
    "fecha": "2026-12-28T13:46:24Z"
   },
   {
-   "titulo": "Operativo de la Policía saca casi una tonelada de pólvora de las calles en el suroccidente del país: sigue la alerta en el Valle por 63 quemados",
-   "extracto": "La Fuerza Pública aplicó 256 medidas correctivas en Valle, Cauca y Nariño para evitar más reportes de quemados durante el fin de año.",
-   "enlace": "https://www.eltiempo.com/colombia/cali/operativo-de-la-policia-saca-casi-una-tonelada-de-polvora-de-las-calles-en-el-suroccidente-del-pais-sigue-la-alerta-en-el-valle-por-63-quemados-3612374",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32d4c912c55.png",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-28T21:42:49Z"
-  },
-  {
    "titulo": "'Hay que vivirlo para entenderlo': una cubana en Barranquilla habla sobre los ataques de EE. UU., su familia en la isla y el futuro de su país",
    "extracto": "Elizabeth, inmigrante cubana, relató a EL TIEMPO cómo recibió la noticia de la intervención estadounidense y se esperanza con regresar a la isla.",
    "enlace": "https://www.eltiempo.com/colombia/barranquilla/hay-que-vivirlo-para-entenderlo-una-cubana-en-barranquilla-habla-sobre-los-ataques-de-ee-uu-su-familia-en-la-isla-y-el-futuro-de-su-pais-3612380",
@@ -123,6 +253,16 @@
    "fecha": "2026-12-28T21:31:16Z"
   },
   {
+   "titulo": "Las Martí quieren dejar una huella y brillar como el oro en el Vallenato",
+   "extracto": "Las hermanas gemelas Andrea y Vanessa Martí hablan de su experiencia en este género y de un disco que propone otros sonidos y un mensaje sanador.",
+   "enlace": "https://www.eltiempo.com/cultura/las-marti-quieren-dejar-una-huella-y-brillar-como-el-oro-en-el-vallenato-3612401",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32fa785e781.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-29T01:29:51Z"
+  },
+  {
    "titulo": "Mujer fue asesinada en plena Navidad en Itagüí y su hijo resultó herido: el señalado agresor es su pareja",
    "extracto": "La celebración de Navidad terminó en tragedia para una familia de Itagüí. Durante la madrugada del viernes 25 de diciembre, Luz Elena Serna Giménez, de 44 años, murió luego de ser…",
    "enlace": "https://www.elcolombiano.com/antioquia/asesinato-navidad-itagui-luz-elena-serna-feminicidio-justicia-JK45298111",
@@ -131,6 +271,16 @@
    "categoria": "antioquia",
    "etiqueta": "Antioquia",
    "fecha": "2026-12-28T13:24:03Z"
+  },
+  {
+   "titulo": "En Alemania, un restaurante les dice adiós a la comida rápida: las abuelas preparan recetas caseras y combaten la soledad",
+   "extracto": "La cocina se convierte en un espacio de encuentro y reconocimiento para las personas mayores.",
+   "enlace": "https://www.eltiempo.com/cultura/gente/en-alemania-un-restaurante-les-dice-adios-a-la-comida-rapida-las-abuelas-preparan-recetas-caseras-y-combaten-la-soledad-3612407",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b33082640f20.png",
+   "fuente": "El Tiempo",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-29T01:17:44Z"
   },
   {
    "titulo": "Podcast | Ya está al aire la tercera temporada completa de Revelaciones del Bajo Mundo. ¡Atrévase a mirarla!",
@@ -163,6 +313,26 @@
    "fecha": "2026-12-28T20:58:21Z"
   },
   {
+   "titulo": "Mariana Zamorano se va de Santa Fe: baja sensible para las leonas en el 2027",
+   "extracto": "La futbolista se despidió de la afición y tomará un nuevo rumbo.",
+   "enlace": "https://www.eltiempo.com/deportes/futbol-colombiano/mariana-zamorano-se-va-de-santa-fe-baja-sensible-para-las-leonas-en-el-3612396",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/02/15/69924d9c2c04c.r_d.755-453-0.jpeg",
+   "fuente": "El Tiempo",
+   "categoria": "deportes",
+   "etiqueta": "Deportes",
+   "fecha": "2026-12-29T00:49:18Z"
+  },
+  {
+   "titulo": "Guanacos: el ancestral camélido sudamericano que sorprende por su adaptación al frío extremo",
+   "extracto": "Sus hábitos sociales, sus encuentros con depredadores y sus largos desplazamientos revelan aspectos poco conocidos de su comportamiento.",
+   "enlace": "https://www.eltiempo.com/cultura/gente/guanacos-el-ancestral-camelido-sudamericano-que-sorprende-por-su-adaptacion-al-frio-extremo-3612405",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b330171b4481.png",
+   "fuente": "El Tiempo",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-29T00:48:50Z"
+  },
+  {
    "titulo": "Distrito de Cartagena toca las puertas de la nación para rescatar y modernizar a Transcaribe: conozca los siete proyectos por más de $537.000 millones",
    "extracto": "La puesta en marcha de una ruta piloto de movilidad sostenible por la bahía de Cartagena daría un giro en el 2027 hacia el transporte acuático.",
    "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/distrito-de-cartagena-toca-las-puertas-de-la-nacion-para-rescatar-y-modernizar-a-transcaribe-conozca-los-siete-proyectos-por-mas-de-537-000-millones-3612365",
@@ -193,24 +363,14 @@
    "fecha": "2026-12-28T20:25:51Z"
   },
   {
-   "titulo": "Así han caído los principales cabecillas de las disidencias y bandas criminales en el Valle: estos son los golpes con tecnología en la región",
-   "extracto": "La Gobernación del Valle destacó los resultados propinados en los últimos cuatro meses contra los mandos de estructuras armadas.",
-   "enlace": "https://www.eltiempo.com/colombia/cali/asi-han-caido-los-principales-cabecillas-de-las-disidencias-y-bandas-criminales-en-el-valle-estos-son-los-golpes-con-tecnologia-en-la-region-3612351",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c4810140bd.r_d.1036-403-0.png",
+   "titulo": "El último post de Ana Gabriela Amato, esposa de Julián Quiñones, antes de su muerte: 'Que Jesús siempre viva en sus corazones'",
+   "extracto": "Las imágenes estuvieron acompañadas de unas palabras relacionadas con la fe que ahora han despertado diferentes reacciones en redes sociales.",
+   "enlace": "https://www.eltiempo.com/cultura/gente/el-ultimo-post-de-ana-gabriela-amato-esposa-de-julian-quinones-antes-de-su-muerte-que-jesus-siempre-viva-en-sus-corazones-3612400",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32fa09639e1.png",
    "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-28T20:22:08Z"
-  },
-  {
-   "titulo": "EPM alerta por sequía histórica y riesgo de cortes en 2027 en Medellín: 'Nunca habíamos visto caudales tan bajitos'",
-   "extracto": "El déficit de lluvias de hasta 53 % y el aumento del consumo en diciembre ponen en jaque a los embalses Piedras Blancas, La Fe y Riogrande II.",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/epm-alerta-por-sequia-historica-y-riesgo-de-cortes-en-2027-en-medellin-nunca-habiamos-visto-caudales-tan-bajitos-3612366",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32c24c7b9fc.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-28T20:19:41Z"
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-29T00:19:31Z"
   },
   {
    "titulo": "“Andrés Guerra me parece un desleal institucional y debería renunciar”: Rodrigo Hernández, precandidato a la Gobernación de Antioquia",
@@ -221,26 +381,6 @@
    "categoria": "antioquia",
    "etiqueta": "Antioquia",
    "fecha": "2026-12-28T12:17:35Z"
-  },
-  {
-   "titulo": "La angustiante búsqueda de un suboficial del Ejército desaparecido en Yopal hace 10 días",
-   "extracto": "Rubén Darío Largo Ocampos salió de la sede de la Brigada 16, donde visitaba a su esposa, también militar. Esto se sabe de su desaparición.",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/la-angustiante-busqueda-de-un-suboficial-del-ejercito-desaparecido-en-yopal-hace-10-dias-3612356",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32b78134064.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-28T19:40:10Z"
-  },
-  {
-   "titulo": "Antioquia en alerta: las muertes proyectadas para 2026 ya superan las de pandemia y ponen a prueba el cierre de año",
-   "extracto": "Hospitales sobre el 140% y alzas en fallecimientos desde 2023 impulsan llamados a evitar pólvora, alcohol, licor y vías seguras.",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/antioquia-en-alerta-las-muertes-proyectadas-para-2026-ya-superan-las-de-pandemia-y-ponen-a-prueba-el-cierre-de-ano-3612315",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2022/09/24/632fd84d1b17a.r_d.404-107-0.png",
-   "fuente": "El Tiempo",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-28T19:17:11Z"
   },
   {
    "titulo": "Sandra Ramírez sí irá a juicio por violencia sexual contra menores reclutadas por las Farc",
@@ -303,14 +443,14 @@
    "fecha": "2026-12-28T20:58:23Z"
   },
   {
-   "titulo": "River Plate lidera en el mundo como el club con mayor promedio de asistencia: este es el top-10 durante 2026",
-   "extracto": "Escalafón de los escenarios que más convocaron aficionados.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/river-plate-lidera-en-el-mundo-como-el-club-con-mayor-promedio-de-asistencia-este-es-el-top-10-durante-3612372",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2023/06/03/647ba4650c5a4.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-28T20:51:21Z"
+   "titulo": "El Retiro, Guatapé y otros seis pueblos de Antioquia con fiestas populares para recibir el 2027",
+   "extracto": "Ni siquiera ha terminado diciembre y ya en Antioquia están cerrando la temporada navideña con las fiestas populares de algunos municipios. En otros, por el contrario, termina esta…",
+   "enlace": "https://www.elcolombiano.com/cultura/fiestas-muncipales-antioquia-diciembre-2026-y-enero-2027-GD45316275",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/OOLU/el-retorno-1_52477285_20261228155338.jpg",
+   "fuente": "El Colombiano",
+   "categoria": "cultura",
+   "etiqueta": "Cultura",
+   "fecha": "2026-12-28T20:53:35Z"
   },
   {
    "titulo": "SIC busca determinar si hubo pactos entre empresas para quedarse con contratos de drones en el Gobierno Petro",
@@ -333,16 +473,6 @@
    "fecha": "2026-12-28T20:17:29Z"
   },
   {
-   "titulo": "Sorpresa en el Six Kings Slam: Lorenzo Musetti elimina a uno de los favoritos, Carlos Alcaraz",
-   "extracto": "El italiano se impuso por 6-4 y 7-5.",
-   "enlace": "https://www.eltiempo.com/deportes/tenis/sorpresa-en-el-six-kings-slam-lorenzo-musetti-elimina-a-uno-de-los-favoritos-carlos-alcaraz-3612363",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/18/6afdd14d9c4d1.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-28T20:09:39Z"
-  },
-  {
    "titulo": "Santa Marta aún paga la factura del paro armado: caen 69% las reseñas de hoteles y restaurantes y el golpe supera 6% del PIB",
    "extracto": "Vista de noche y desde un satélite, Santa Marta perdió brillo. Por ejemplo, hasta el 21 de septiembre, su luminosidad crecía más que la de Cartagena; en las diez semanas…",
    "enlace": "https://www.elcolombiano.com/colombia/turismo-santa-marta-paro-armado-ocupacion-hotelera-diciembre-2026-LC45304719",
@@ -351,16 +481,6 @@
    "categoria": "colombia",
    "etiqueta": "Colombia",
    "fecha": "2026-12-28T16:03:02Z"
-  },
-  {
-   "titulo": "Remco Evenepoel prepara su asalto: las claves del corredor belga para no seguir siendo segundo detrás de Tadej Pogacar",
-   "extracto": "El corredor del Red Bull-Bora-Hansgrohe entrena sobre los adoquines.",
-   "enlace": "https://www.eltiempo.com/deportes/ciclismo/remco-evenepoel-prepara-su-asalto-las-claves-del-corredor-belga-para-no-seguir-siendo-segundo-detras-de-tadej-pogacar-3612332",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/20/6ab03b3bf173b.r_d.2198-542-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-28T19:37:15Z"
   },
   {
    "titulo": "A pocas horas de Bogotá está una de las playas mejor calificadas del mundo que integra prestigioso escalafón: así puede llegar desde la capital",
@@ -373,16 +493,6 @@
    "fecha": "2026-12-28T19:34:24Z"
   },
   {
-   "titulo": "Polémica en Argentina por Yoshan Valois: su paso por torneo barrial en Colombia casi lo deja lesionado",
-   "extracto": "El delantero colombiano por poco sale lesionado y generó críticas en Argentina por exponer su salud.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/polemica-en-argentina-por-yoshan-valois-su-paso-por-torneo-barrial-en-colombia-casi-lo-deja-lesionado-3612354",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32b77198c6e.png",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-28T19:32:39Z"
-  },
-  {
    "titulo": "Papa León XIV adoptó un perrito: es la primera vez en 50 años que pasa en la Iglesia",
    "extracto": "El cachorro fue regalado tras una visita a Perú. Ahora corretea por los apartamentos pontificios y pasea por los jardines de Castel Gandolfo.",
    "enlace": "https://www.eltiempo.com/cultura/gente/papa-leon-xiv-adopto-un-perrito-es-la-primera-vez-en-50-anos-que-pasa-en-la-iglesia-3612348",
@@ -391,16 +501,6 @@
    "categoria": "cultura",
    "etiqueta": "Cultura",
    "fecha": "2026-12-28T19:17:16Z"
-  },
-  {
-   "titulo": "Jhon Durán recibió el alta y estará disponible para el juegazo entre Benfica y el Sporting de Lisboa de Luis Suárez",
-   "extracto": "Marco Silva despejó las dudas sobre el colombiano y confirmó que tendrá a todo su grupo a disposición para el compromiso.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/jhon-duran-recibio-el-alta-y-estara-disponible-para-el-juegazo-entre-benfica-y-el-sporting-de-lisboa-de-luis-suarez-3612350",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/10/21/6ad8ad8b9b6ee.r_d.1238-565-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-28T19:16:54Z"
   },
   {
    "titulo": "Creador de contenido llegó con dos camiones de bicicletas a su antiguo barrio para regalarlas a los niños, pero terminó molesto por las exigencias",
@@ -423,16 +523,6 @@
    "fecha": "2026-12-28T18:51:08Z"
   },
   {
-   "titulo": "Invima lanzó alerta por bloqueador solar que causa quemaduras: no cuenta con autorización para su venta",
-   "extracto": "La Alerta Sanitaria No. 428-2026, publicada el 24 de diciembre, recomendó suspender su uso y denunciar los canales de comercialización.",
-   "enlace": "https://www.eltiempo.com/cultura/gente/invima-lanzo-alerta-por-bloqueador-solar-que-causa-quemaduras-no-cuenta-con-autorizacion-para-su-venta-3612338",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32ac8b2722e.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-28T18:50:47Z"
-  },
-  {
    "titulo": "¿Tormentos, de Rodolfo Aicardi, ya no podrá escucharse en Spotify? Esto dijo Discos Fuentes sobre el futuro del éxito navideño",
    "extracto": "Discos Fuentes publicó un comunicado en sus redes sociales en el que reveló que recientemente recibió una notificación de plataformas de streaming , como Spotify, anunciándole que…",
    "enlace": "https://www.elcolombiano.com/cultura/tormentos-rodolfo-aicardi-spotify-plataformas-discos-fuentes-ND45310904",
@@ -441,56 +531,6 @@
    "categoria": "cultura",
    "etiqueta": "Cultura",
    "fecha": "2026-12-28T18:35:58Z"
-  },
-  {
-   "titulo": "Kylian Mbappé conquista el Globe Soccer 2026 y toma revancha tras el Balón de Oro",
-   "extracto": "El delantero del Real Madrid sumó su segundo trofeo en Dubái y lanzó un mensaje sobre la Champions.",
-   "enlace": "https://www.eltiempo.com/deportes/futbol-internacional/kylian-mbappe-conquista-el-globe-soccer-2026-y-toma-revancha-tras-el-balon-de-oro-3612339",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/10/25/6ade7f1f70697.r_d.1375-613-0.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "deportes",
-   "etiqueta": "Deportes",
-   "fecha": "2026-12-28T18:31:52Z"
-  },
-  {
-   "titulo": "¿Es seguro tener el cepillo de dientes en el baño? Esto explican los especialistas",
-   "extracto": "Muchas personas desconocen las bacterias que puede acumular este instrumento si no se guarda de manera correcta y en un lugar adecuado.",
-   "enlace": "https://www.eltiempo.com/cultura/gente/es-seguro-tener-el-cepillo-de-dientes-en-el-bano-esto-explican-los-especialistas-3612319",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32a8a27e6cd.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-28T18:26:38Z"
-  },
-  {
-   "titulo": "Recicladores de Medellín usan el arte para promover el autocuidado y fortalecer sus comunidades",
-   "extracto": "Dos iniciativas trabajan en el uso de elementos de protección durante sus jornadas laborales y la apropiación de espacios culturales y de aprendizaje.",
-   "enlace": "https://www.eltiempo.com/cultura/arte-y-teatro/recicladores-de-medellin-usan-el-arte-para-promover-el-autocuidado-y-fortalecer-sus-comunidades-3612334",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32a6328bdff.jpeg",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-28T18:16:01Z"
-  },
-  {
-   "titulo": "Joven regaló nuevas argollas de matrimonio a sus padres en Navidad, quienes las habían vendido cuando su hija se enfermó a los dos años",
-   "extracto": "La mujer sorprendió a sus progenitores con los anillos que habían tenido que vender años atrás por motivos económicos.",
-   "enlace": "https://www.eltiempo.com/cultura/gente/joven-regalo-nuevas-argollas-de-matrimonio-a-sus-padres-en-navidad-quienes-las-habian-vendido-cuando-su-hija-se-enfermo-a-los-dos-anos-3612333",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32a420d786b.png",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-28T18:13:50Z"
-  },
-  {
-   "titulo": "Avena con limón para desayunar: receta fácil en cinco minutos para iniciar el día con energía y nutrición",
-   "extracto": "Preparación trasnochada con limón, yogur griego y chía para resolver tres desayunos cremosos en minutos; revise cantidades, reposo y tips del video.",
-   "enlace": "https://www.eltiempo.com/cultura/gente/avena-con-limon-para-desayunar-receta-facil-en-cinco-minutos-para-iniciar-el-dia-con-energia-y-nutricion-3612329",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/28/6b32a27af15e1.png",
-   "fuente": "El Tiempo",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-28T18:04:13Z"
   },
   {
    "titulo": "“Ha llegado la hora”: Abelardo celebró ataque de EE. UU. a Cuba e hizo un llamado mundial, ¿de qué se trata?",
@@ -743,46 +783,6 @@
    "fecha": "2026-12-27T15:45:21Z"
   },
   {
-   "titulo": "La vida de Rodolfo Aicardi, el hombre tímido que puso a bailar a un país y conquistó Francia por azar",
-   "extracto": "En 1983, en pleno furor del álbum Thriller, Rodolfo Aicardi llegó a competir de tú a tú con Michael Jackson en Francia. Por eso dos páginas apenas alcanzan para retratar la…",
-   "enlace": "https://www.elcolombiano.com/antioquia/la-vida-de-rodolfo-aicardi-musica-legado-AL45280624",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/438x300/0c0/0d0/center/11101/JGTP/imagen-fcdwferf_52466837_20261226184633.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "antioquia",
-   "etiqueta": "Antioquia",
-   "fecha": "2026-12-26T23:52:00Z"
-  },
-  {
-   "titulo": "Declararon calamidad pública en Venecia, Antioquia, por desabastecimiento de agua en Bolombolo y aplazan sus fiestas",
-   "extracto": "La Alcaldía de Venecia, Antioquia, declaró recientemente una calamidad pública debido al desabastecimiento de agua potable que afecta al corregimiento de Bolombolo, en el…",
-   "enlace": "https://www.elcolombiano.com/antioquia/declaran-calamidad-publica-venecia-antioquia-desabastecimiento-agua-bolombolo-aplazan-fiestas-BE45279008",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/VKHT/foto-declaran-calamidad-publica-en-v_52466304_20261226162002.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "antioquia",
-   "etiqueta": "Antioquia",
-   "fecha": "2026-12-26T21:56:45Z"
-  },
-  {
-   "titulo": "Atacaron con granada lanzada desde un dron a la estación de Policía de Saravena, Arauca: el artefacto no explotó",
-   "extracto": "Durante este sábado 26 de diciembre, un dron no identificado por las autoridades lanzó una granada contra una garita o puesto de vigilancia del perímetro de la Estación de Policía…",
-   "enlace": "https://www.elcolombiano.com/colombia/atacan-granada-lanzada-desde-dron-estacion-policia-saravena-arauca-artefacto-no-exploto-BL45281426",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/IBHT/foto-atacaron-con-granada-lanzada-de_52466991_20261226205911.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-27T02:04:20Z"
-  },
-  {
-   "titulo": "Barichara le dará el último adiós al pintor colombiano David Manzur: fecha, hora y lugar del homenaje público",
-   "extracto": "Las exequias del pintor colombiano David Manzur, fallecido el 24 de diciembre a los 97 años, se realizarán el lunes 28 de diciembre de 2026, a las 4:30 p. m., en la Capilla Jesús…",
-   "enlace": "https://www.elcolombiano.com/colombia/barichara-despide-pintor-colombiano-david-manzur-fecha-hora-lugar-homenaje-publico-JL45280999",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/450x300/0c0/0d0/center/11101/WCCT/foto-barichara-le-dara-el-ultimo-adi_52466964_20261226203308.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "colombia",
-   "etiqueta": "Colombia",
-   "fecha": "2026-12-27T01:43:07Z"
-  },
-  {
    "titulo": "Barichara le dará el último adiós al pintor colombiano David Manzur: fecha, hora y lugar del homenaje público",
    "extracto": "Las exequias del pintor colombiano David Manzur, fallecido el 24 de diciembre a los 97 años, se realizarán el lunes 28 de diciembre de 2026, a las 4:30 p. m., en la Capilla Jesús…",
    "enlace": "https://www.elcolombiano.com/cultura/barichara-despide-pintor-colombiano-david-manzur-fecha-hora-lugar-homenaje-publico-JL45280999",
@@ -831,26 +831,6 @@
    "categoria": "cultura",
    "etiqueta": "Cultura",
    "fecha": "2026-12-26T14:31:53Z"
-  },
-  {
-   "titulo": "Las películas de Clint Eastwood que hay que ver para conocer su legado en el cine",
-   "extracto": "Probablemente la noticia de la muerte de un artista —pongamos el caso de Clint Eastwood— desata la curiosidad de la gente por sus aventuras amorosas, por las anécdotas que…",
-   "enlace": "https://www.elcolombiano.com/cultura/peliculas-de-clint-eastwood-CF45264633",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/420x300/0c0/0d0/center/11101/DCGC/7pya535kgrbuvfc4sgd5rrhz64_52462614_20261225171156.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-25T22:37:17Z"
-  },
-  {
-   "titulo": "Colombia despide a David Manzur: el maestro en sus propias palabras",
-   "extracto": "Recientemente el maestro David Manzur le concedió dos entrevistas a la periodista Sara Kapkin, de EL COLOMBIANO. Una fue en 2025, cuando le entregó la escultura Caballo al viento…",
-   "enlace": "https://www.elcolombiano.com/cultura/david-manzur-pintor-colombiano-IF45263946",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/449x300/0c0/0d0/center/11101/CLUV/david-manzur-m-17_52462343_20261225162051.jpg",
-   "fuente": "El Colombiano",
-   "categoria": "cultura",
-   "etiqueta": "Cultura",
-   "fecha": "2026-12-25T21:20:36Z"
   },
   {
    "titulo": "“El ardor es insoportable”: la amarga historia de los niños quemados con pólvora que se repite cada diciembre",
